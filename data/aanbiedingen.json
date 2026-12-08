@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2026-12-07T16:57:08.999Z",
- "datum": "2026-12-07",
+ "opgehaald_op": "2026-12-08T16:40:20.390Z",
+ "datum": "2026-12-08",
  "winkels": {
   "jumbo": {
    "ok": true,
    "aantal": 254,
-   "ms": 1032
+   "ms": 1628
   },
   "aldi": {
    "ok": true,
    "aantal": 223,
-   "ms": 700
+   "ms": 1524
   },
   "poiesz": {
    "ok": true,
    "aantal": 200,
-   "ms": 935
+   "ms": 1469
   },
   "lidl": {
    "ok": true,
    "aantal": 59,
-   "ms": 550
+   "ms": 629
   },
   "ah": {
    "ok": true,
    "aantal": 115,
-   "ms": 248
+   "ms": 283
   }
  },
  "aanbiedingen": [
@@ -517,7 +517,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-02",
-   "geldig_tot": "2026-12-08",
+   "geldig_tot": "2026-12-13",
    "categorie": "Verse maaltijden en gemak",
    "url": "https://www.jumbo.com/aanbiedingen/alle-jumbo-pannenkoeken-pancakes-of-poffertjes/3022998",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2049/Weekaanbiedingen-Week-49_84.png"
@@ -636,7 +636,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-02",
-   "geldig_tot": "2026-12-08",
+   "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.jumbo.com/aanbiedingen/jumbo-gerookte-zalm/3023022",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2049/Weekaanbiedingen-Week-49_82.png"
@@ -2166,7 +2166,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-11-25",
-   "geldig_tot": "2026-12-09",
+   "geldig_tot": "2027-01-03",
    "categorie": "Bier en wijn",
    "url": "https://www.jumbo.com/aanbiedingen/diverse-wijnen/wa48_wijnen",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Afprijzingen/wa48_wijnen.png"
@@ -3329,23 +3329,6 @@
   },
   {
    "winkel": "jumbo",
-   "id": "3023576",
-   "titel": "Jumbo IJslandse gerookte zalm",
-   "merk": null,
-   "omschrijving": "Verpakking 100 gram",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-09",
-   "geldig_tot": "2026-12-13",
-   "categorie": "Vlees, vis en vega",
-   "url": "https://www.jumbo.com/aanbiedingen/jumbo-ijslandse-gerookte-zalm/3023576",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_71.png"
-  },
-  {
-   "winkel": "jumbo",
    "id": "3023683",
    "titel": "Jumbo's falafel pikant",
    "merk": null,
@@ -4244,6 +4227,23 @@
    "categorie": "Bier en wijn",
    "url": "https://www.jumbo.com/aanbiedingen/jumbo-prosecco-spumante/3023448",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_84.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025473",
+   "titel": "Ontvang een gratis glas bij een Stella artikel",
+   "merk": null,
+   "omschrijving": "Maximaal 2 glazen per bestelling",
+   "actie": "Gratis glas bij 1 stuk",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "online",
+   "geldig_van": "2026-12-09",
+   "geldig_tot": "2026-12-22",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/ontvang-een-gratis-glas-bij-een-stella-artikel/3025473",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Premiaten/Leffe%20Premiaat%20Briefing.png"
   },
   {
    "winkel": "jumbo",
@@ -12139,12 +12139,12 @@
    "titel": "Hertog Jan 0.0",
    "merk": null,
    "omschrijving": "6 x 330 ml",
-   "actie": "-43%",
+   "actie": "-42%",
    "actieprijs": 3.89,
    "aantal": 1,
    "normaalprijs": 6.79,
    "alleen": null,
-   "geldig_van": "2026-12-07",
+   "geldig_van": "2026-12-08",
    "geldig_tot": "2026-12-13",
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/hertog-jan-0-0/p11317837",
