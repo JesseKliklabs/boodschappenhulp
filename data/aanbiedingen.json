@@ -1,31 +1,30 @@
 {
- "opgehaald_op": "2026-12-09T18:56:24.052Z",
- "datum": "2026-12-09",
+ "opgehaald_op": "2026-12-10T20:51:12.603Z",
+ "datum": "2026-12-10",
  "winkels": {
   "jumbo": {
    "ok": true,
-   "aantal": 180,
-   "ms": 2416
+   "aantal": 275,
+   "ms": 1634
   },
   "aldi": {
    "ok": true,
    "aantal": 223,
-   "ms": 817
+   "ms": 124
   },
   "poiesz": {
    "ok": true,
-   "aantal": 200,
-   "ms": 1133
+   "aantal": 201,
+   "ms": 1285
   },
   "lidl": {
    "ok": true,
    "aantal": 59,
-   "ms": 580
+   "ms": 301
   },
   "ah": {
-   "ok": true,
-   "aantal": 115,
-   "ms": 198
+   "ok": false,
+   "fout": "AH: geen PDF-link gevonden in folder bonus-week-51-2026 (pagina-opbouw veranderd?)"
   }
  },
  "aanbiedingen": [
@@ -1222,7 +1221,7 @@
   {
    "winkel": "jumbo",
    "id": "3023392",
-   "titel": "Jumbo gegrilde slagersachterham",
+   "titel": "Jumbo biologische gegrilde slagersachterham",
    "merk": null,
    "omschrijving": "Verpakking ca. 100 gram",
    "actie": "25% korting",
@@ -1233,7 +1232,7 @@
    "geldig_van": "2026-12-09",
    "geldig_tot": "2026-12-13",
    "categorie": "Vleeswaren, kaas en tapas",
-   "url": "https://www.jumbo.com/aanbiedingen/jumbo-gegrilde-slagersachterham/3023392",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-biologische-gegrilde-slagersachterham/3023392",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_80.png"
   },
   {
@@ -2284,8 +2283,8 @@
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-01-07",
-   "geldig_tot": "2026-12-29",
+   "geldig_van": "2026-12-02",
+   "geldig_tot": "2027-04-20",
    "categorie": "Frisdrank en sappen",
    "url": "https://www.jumbo.com/aanbiedingen/coca-cola/bk_colafles_c",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Bundels/Colafles-26.png"
@@ -2301,8 +2300,8 @@
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-01-07",
-   "geldig_tot": "2026-12-29",
+   "geldig_van": "2026-12-02",
+   "geldig_tot": "2027-03-09",
    "categorie": "Frisdrank en sappen",
    "url": "https://www.jumbo.com/aanbiedingen/coca-cola/bk_colablik_c",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Bundels/Colablik26.png"
@@ -3090,6 +3089,1621 @@
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Bieraanbiedingen/Bierkratten2026.png"
   },
   {
+   "winkel": "jumbo",
+   "id": "3023549",
+   "titel": "Alle La Place koffiebonen of Nespresso cups",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/alle-la-place-koffiebonen-of-nespresso-cups/3023549",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_38.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023510",
+   "titel": "Crystal Clear, Pepsi, Rivella, Royal Club of Sourcy",
+   "merk": null,
+   "omschrijving": "Alle flessen à 1 liter of Pepsi flesjes à 500 ml",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/crystal-clear-pepsi-rivella-royal-club-of-sourcy/3023510",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_54.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023501",
+   "titel": "Jumbo beenham of slagersachterham",
+   "merk": null,
+   "omschrijving": "Alle verpakkingen circa 110-120 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-beenham-of-slagersachterham/3023501",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_62.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023377",
+   "titel": "Biefstuk",
+   "merk": null,
+   "omschrijving": "Schaal ca. 300 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/biefstuk/3023377",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_53.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023571",
+   "titel": "Alle verse pasta's",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/alle-verse-pastas/3023571",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_49.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023438",
+   "titel": "Jumbo burrata, mascarpone of ricotta",
+   "merk": null,
+   "omschrijving": "Van de zelfbedieningsafdeling",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-burrata-mascarpone-of-ricotta/3023438",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_63.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023466",
+   "titel": "Alle Hertog",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/alle-hertog/3023466",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_31.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023623",
+   "titel": "Garden Gourmet vleesvervangers",
+   "merk": null,
+   "omschrijving": "Alle schalen à 160-200 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/garden-gourmet-vleesvervangers/3023623",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_57.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023439",
+   "titel": "Alle Axe",
+   "merk": null,
+   "omschrijving": "M.u.v. Giftsets",
+   "actie": "2+3 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/alle-axe/3023439",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_21.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023605",
+   "titel": "Alle Robijn",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+2 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/alle-robijn/3023605",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_43.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023505",
+   "titel": "Jumbo Franse roombrie, Bleu d'Auvergne, Port Salut of Cremeux",
+   "merk": null,
+   "omschrijving": "Alle verpakkingen circa 140-221 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-franse-roombrie-bleu-dauvergne-port-salut-of-cremeux/3023505",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_64.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023643",
+   "titel": "Wokgroente",
+   "merk": null,
+   "omschrijving": "Alle zakken à 400 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": null,
+   "url": "https://www.jumbo.com/aanbiedingen/wokgroente/3023643",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_93.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023420",
+   "titel": "Jumbo's versgeperste sappen of smoothies",
+   "merk": null,
+   "omschrijving": "Alle flesjes à 250 ml",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbos-versgeperste-sappen-of-smoothies/3023420",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_71.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023572",
+   "titel": "Jumbo verse friet",
+   "merk": null,
+   "omschrijving": "Zak 1 kilo",
+   "actie": "voor 1,89",
+   "actieprijs": 1.89,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-verse-friet/3023572",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_68.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025119",
+   "titel": "Tessa appels",
+   "merk": null,
+   "omschrijving": "Zak 1 kilo",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/tessa-appels/3025119",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_02.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025120",
+   "titel": "Zoete aardappelen",
+   "merk": null,
+   "omschrijving": "Zak 1 kilo",
+   "actie": "voor 2,49",
+   "actieprijs": 2.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/zoete-aardappelen/3025120",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_11.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025230",
+   "titel": "Zoete puntpaprika",
+   "merk": null,
+   "omschrijving": "Zak 500 gram",
+   "actie": "voor 2,69",
+   "actieprijs": 2.69,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/zoete-puntpaprika/3025230",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_10.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025253",
+   "titel": "Spruiten",
+   "merk": null,
+   "omschrijving": "Zak 500 gram",
+   "actie": "voor 0,79",
+   "actieprijs": 0.79,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/spruiten/3025253",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_08.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025274",
+   "titel": "Handsinaasappelen",
+   "merk": null,
+   "omschrijving": "Net 2 kilo",
+   "actie": "voor 2,49",
+   "actieprijs": 2.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/handsinaasappelen/3025274",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_04.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025294",
+   "titel": "Mandarijnen",
+   "merk": null,
+   "omschrijving": "Net 1 kilo",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/mandarijnen/3025294",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_07.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025310",
+   "titel": "Pitloze witte druiven",
+   "merk": null,
+   "omschrijving": "Bak 500 gram",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/pitloze-witte-druiven/3025310",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_01.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025311",
+   "titel": "Bospeen",
+   "merk": null,
+   "omschrijving": "Per bos",
+   "actie": "voor 0,99",
+   "actieprijs": 0.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/bospeen/3025311",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_12.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025312",
+   "titel": "Mini roma trostomaten",
+   "merk": null,
+   "omschrijving": "Bak 250 gram",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/mini-roma-trostomaten/3025312",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_13.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025321",
+   "titel": "Mango",
+   "merk": null,
+   "omschrijving": "Los, per stuk",
+   "actie": "voor 1,49",
+   "actieprijs": 1.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/mango/3025321",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_03.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025323",
+   "titel": "Snackgroente tomaatjes",
+   "merk": null,
+   "omschrijving": "Bak 500 gram",
+   "actie": "2 voor 4,99",
+   "actieprijs": 4.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/snackgroente-tomaatjes/3025323",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_09.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025324",
+   "titel": "Aubergine",
+   "merk": null,
+   "omschrijving": "Los, per stuk",
+   "actie": "voor 0,89",
+   "actieprijs": 0.89,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/aubergine/3025324",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_14.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025233",
+   "titel": "Pitahaya",
+   "merk": null,
+   "omschrijving": "Los, per stuk",
+   "actie": "voor 4,99",
+   "actieprijs": 4.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/pitahaya/3025233",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_101.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025235",
+   "titel": "Lychees",
+   "merk": null,
+   "omschrijving": "Net 500 gram",
+   "actie": "voor 2,99",
+   "actieprijs": 2.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/lychees/3025235",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_102.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025236",
+   "titel": "Nashipeer",
+   "merk": null,
+   "omschrijving": "Schaal 2 stuks",
+   "actie": "voor 2,49",
+   "actieprijs": 2.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/nashipeer/3025236",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_103.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025238",
+   "titel": "Granaatappel",
+   "merk": null,
+   "omschrijving": "Los, per stuk",
+   "actie": "voor 1,49",
+   "actieprijs": 1.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/granaatappel/3025238",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_104.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025255",
+   "titel": "Passievrucht",
+   "merk": null,
+   "omschrijving": "Schaal 6 stuks",
+   "actie": "voor 3,49",
+   "actieprijs": 3.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/passievrucht/3025255",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_105.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025317",
+   "titel": "Mango eetrijp",
+   "merk": null,
+   "omschrijving": "Schaal 2 stuks",
+   "actie": "voor 3,29",
+   "actieprijs": 3.29,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/mango-eetrijp/3025317",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_106.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025332",
+   "titel": "Avocado",
+   "merk": null,
+   "omschrijving": "Schaal 2 stuks",
+   "actie": "voor 2,79",
+   "actieprijs": 2.79,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/avocado/3025332",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_107.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025361",
+   "titel": "Physalis",
+   "merk": null,
+   "omschrijving": "Bak 100 gram",
+   "actie": "voor 2,49",
+   "actieprijs": 2.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/physalis/3025361",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_108.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025362",
+   "titel": "Vijgen",
+   "merk": null,
+   "omschrijving": "Bak 4 stuks",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/vijgen/3025362",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_109.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023559",
+   "titel": "Jumbo basis mix italiaans",
+   "merk": null,
+   "omschrijving": "Zak 400 gram",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Aardappelen, groente en fruit",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-basis-mix-italiaans/3023559",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_61.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023597",
+   "titel": "Verspakket Griekse gehaktschotel, lasagne, lemon chicken of fusilli salsa rossa",
+   "merk": null,
+   "omschrijving": "Per stuk",
+   "actie": "voor 3,99",
+   "actieprijs": 3.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Verse maaltijden en gemak",
+   "url": "https://www.jumbo.com/aanbiedingen/verspakket-griekse-gehaktschotel-lasagne-lemon-chicken-of-fusilli-salsa-rossa/3023597",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_89.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023378",
+   "titel": "Jumbo's verse of goed gevulde soepen",
+   "merk": null,
+   "omschrijving": "Alle bekers à 500 gram",
+   "actie": "50% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Verse maaltijden en gemak",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbos-verse-of-goed-gevulde-soepen/3023378",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_70.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023594",
+   "titel": "Roerbakgarnalen",
+   "merk": null,
+   "omschrijving": "Naturel of knoflook · Alle schalen à 190 of 350 gram",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Vlees, vis en vega",
+   "url": "https://www.jumbo.com/aanbiedingen/roerbakgarnalen/3023594",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_84.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023474",
+   "titel": "Jumbo luxe feeststol",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "voor 2,49",
+   "actieprijs": 2.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Brood en gebak",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-luxe-feeststol/3023474",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_65.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023484",
+   "titel": "Alle Jumbo flatbreads, Turkse broden of pita's",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Brood en gebak",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-jumbo-flatbreads-turkse-broden-of-pitas/3023484",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_34.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023399",
+   "titel": "Jumbo tulbanden",
+   "merk": null,
+   "omschrijving": "Half of heel van de bakkerij, per stuk",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Brood en gebak",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-tulbanden/3023399",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_67.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023396",
+   "titel": "Jumbo magere kwark 0% vet",
+   "merk": null,
+   "omschrijving": "Alle bekers à 500 gram · M.u.v. Naturel",
+   "actie": "2 voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Zuivel, boter en eieren",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbo-magere-kwark-0-vet/3023396",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_66.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023437",
+   "titel": "Alle Optimel kwark, yoghurt of vla",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2 voor 3,49",
+   "actieprijs": 3.49,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Zuivel, boter en eieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-optimel-kwark-yoghurt-of-vla/3023437",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_41.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023456",
+   "titel": "Vifit, Optimel of Chocomel gekoeld",
+   "merk": null,
+   "omschrijving": "Alle pakjes of flesjes à 300-500 ml, per stuk",
+   "actie": "voor 0,99",
+   "actieprijs": 0.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Zuivel, boter en eieren",
+   "url": "https://www.jumbo.com/aanbiedingen/vifit-optimel-of-chocomel-gekoeld/3023456",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_90.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023714",
+   "titel": "Alle Den Eelder",
+   "merk": null,
+   "omschrijving": "M.u.v. Vla",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Zuivel, boter en eieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-den-eelder/3023714",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_23.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023419",
+   "titel": "Beemster",
+   "merk": null,
+   "omschrijving": "Van de zelfbedieningsafdeling, alle verpakkingen à 125-150 gram",
+   "actie": "2 voor 3,99",
+   "actieprijs": 3.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Vleeswaren, kaas en tapas",
+   "url": "https://www.jumbo.com/aanbiedingen/beemster/3023419",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_51.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023467",
+   "titel": "Stegeman droge worst",
+   "merk": null,
+   "omschrijving": "Alle verpakkingen à 120-225 gram",
+   "actie": "2 voor 4,99",
+   "actieprijs": 4.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Vleeswaren, kaas en tapas",
+   "url": "https://www.jumbo.com/aanbiedingen/stegeman-droge-worst/3023467",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_87.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023468",
+   "titel": "Alle Jean Bâton sauzen",
+   "merk": null,
+   "omschrijving": "M.u.v. Weckpotten",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Conserven, soepen, sauzen, oliën",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-jean-baton-sauzen/3023468",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_32.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023469",
+   "titel": "Alle Knorr sauzen",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Conserven, soepen, sauzen, oliën",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-knorr-sauzen/3023469",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_37.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023470",
+   "titel": "Maggi maaltijdmixen of Heat & Eat",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Wereldkeukens, kruiden, pasta en rijst",
+   "url": "https://www.jumbo.com/aanbiedingen/maggi-maaltijdmixen-of-heat-eat/3023470",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_75.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023909",
+   "titel": "Alle broodbeleg van Hero, Lotus, De Ruijter, Venz, Calvé, Duo Penotti of Melvita",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Ontbijt, broodbeleg en bakproducten",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-broodbeleg-van-hero-lotus-de-ruijter-venz-calve-duo-penotti-of-melvita/3023909",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_22.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023514",
+   "titel": "Jumbo's boterhampasta",
+   "merk": null,
+   "omschrijving": "Alle potten à 200 of 330 gram",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Ontbijt, broodbeleg en bakproducten",
+   "url": "https://www.jumbo.com/aanbiedingen/jumbos-boterhampasta/3023514",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_69.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023458",
+   "titel": "Alle After Eight",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koek, snoep, chocolade en chips",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-after-eight/3023458",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_17.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023534",
+   "titel": "Lay's of Cheetos",
+   "merk": null,
+   "omschrijving": "Alle zakken à 100-125 gram · M.u.v. Lay's chips paprika en naturel 100 gram",
+   "actie": "2 voor 2,99",
+   "actieprijs": 2.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koek, snoep, chocolade en chips",
+   "url": "https://www.jumbo.com/aanbiedingen/lays-of-cheetos/3023534",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_73.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023554",
+   "titel": "Tyrrells",
+   "merk": null,
+   "omschrijving": "Alle zakken à 150 gram, per zak",
+   "actie": "voor 1,99",
+   "actieprijs": 1.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koek, snoep, chocolade en chips",
+   "url": "https://www.jumbo.com/aanbiedingen/tyrrells/3023554",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_88.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023772",
+   "titel": "Alle Frisia",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2e halve prijs",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koek, snoep, chocolade en chips",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-frisia/3023772",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_27.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023550",
+   "titel": "Douwe Egberts oploskoffie of Senseo koffiepads melkvarianten",
+   "merk": null,
+   "omschrijving": "Alle potten à 200 gram, verpakkingen à 8, 10 of 25 stuks of pads à 8 of 16 stuks",
+   "actie": "2e halve prijs",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koffie en thee",
+   "url": "https://www.jumbo.com/aanbiedingen/douwe-egberts-oploskoffie-of-senseo-koffiepads-melkvarianten/3023550",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_55.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023868",
+   "titel": "Alle Starbucks of Nescafé oploskoffie in doosjes of Nescafé Roastery of Concentrate",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Koffie en thee",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-starbucks-of-nescafe-oploskoffie-in-doosjes-of-nescafe-roastery-of-concentrate/3023868",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_45.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023512",
+   "titel": "Appelsientje of Dubbeldrank",
+   "merk": null,
+   "omschrijving": "Alle pakken à 1 liter",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Frisdrank en sappen",
+   "url": "https://www.jumbo.com/aanbiedingen/appelsientje-of-dubbeldrank/3023512",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_50.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023738",
+   "titel": "Fanta, Sprite of Fernandes",
+   "merk": null,
+   "omschrijving": "Alle flessen à 1,5 liter",
+   "actie": "2 voor 3,99",
+   "actieprijs": 3.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Frisdrank en sappen",
+   "url": "https://www.jumbo.com/aanbiedingen/fanta-sprite-of-fernandes/3023738",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_56.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023489",
+   "titel": "Speciaalbieren van Grolsch, Grolsch Radler of Grimbergen",
+   "merk": null,
+   "omschrijving": "Krat, set à 6 flesjes of blikjes of los blik à 50 cl",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/speciaalbieren-van-grolsch-grolsch-radler-of-grimbergen/3023489",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_85.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023490",
+   "titel": "Alcoholvrije bieren van Hertog Jan, Corona, Leffe of Tripel Karmeliet",
+   "merk": null,
+   "omschrijving": "Krat of set à 4 of 6 flesjes of blikjes",
+   "actie": "50% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/alcoholvrije-bieren-van-hertog-jan-corona-leffe-of-tripel-karmeliet/3023490",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_16.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023492",
+   "titel": "Montaignan",
+   "merk": null,
+   "omschrijving": "Alle flessen à 750 ml · Land van herkomst: Frankrijk",
+   "actie": "2 voor 8,99",
+   "actieprijs": 8.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/montaignan/3023492",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_79.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023493",
+   "titel": "Mezzacorona",
+   "merk": null,
+   "omschrijving": "Alle flessen à 750 ml · Land van herkomst: Italië",
+   "actie": "2e halve prijs",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/mezzacorona/3023493",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_78.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023552",
+   "titel": "Heineken",
+   "merk": null,
+   "omschrijving": "Alcoholhoudend · Krat of set à 6 of 12 flesjes of blikjes · M.u.v. Gekoelde bieren",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/heineken/3023552",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_60.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023555",
+   "titel": "Los Gansos",
+   "merk": null,
+   "omschrijving": "Alle flessen à 750 ml, per fles · Land van herkomst: Chili",
+   "actie": "voor 4,49",
+   "actieprijs": 4.49,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/los-gansos/3023555",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_74.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023556",
+   "titel": "Bellaccini Prosecco of Freixenet Cava",
+   "merk": null,
+   "omschrijving": "Alle flessen à 200 of 750 ml, per fles",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/bellaccini-prosecco-of-freixenet-cava/3023556",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_52.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023585",
+   "titel": "Speciaalbieren van Hertog Jan, Tripel Karmeliet of Texels",
+   "merk": null,
+   "omschrijving": "Alcoholhoudend · Set à 4, 6 of 12 flesjes of blikjes of los flesje · M.u.v. Geschenkverpakkingen",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/speciaalbieren-van-hertog-jan-tripel-karmeliet-of-texels/3023585",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_86.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023604",
+   "titel": "Pils van Grolsch, Peroni, Bavaria of Alfa",
+   "merk": null,
+   "omschrijving": "M.u.v. Alcoholhoudende kratten en gekoelde bieren",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/pils-van-grolsch-peroni-bavaria-of-alfa/3023604",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_83.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023517",
+   "titel": "Westmalle",
+   "merk": null,
+   "omschrijving": "Set à 4 flesjes",
+   "actie": "voor 7,99",
+   "actieprijs": 7.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/westmalle/3023517",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_91.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3024715",
+   "titel": "Comtesse de Gussac champagne",
+   "merk": null,
+   "omschrijving": "Fles 750 ml · Land van herkomst: Frankrijk",
+   "actie": "voor 9,99",
+   "actieprijs": 9.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "winkel",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Bier en wijn",
+   "url": "https://www.jumbo.com/aanbiedingen/comtesse-de-gussac-champagne/3024715",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_95.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3025101",
+   "titel": "Alle Aviko aardappelspecialiteiten",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2 voor 3,99",
+   "actieprijs": 3.99,
+   "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Diepvries",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-aviko-aardappelspecialiteiten/3025101",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_100.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023565",
+   "titel": "Page vochtig toiletpapier of Kleenex zakdoekjes of tissues",
+   "merk": null,
+   "omschrijving": "Alle verpakkingen à 48-64 stuks, per verpakking",
+   "actie": "voor 0,99",
+   "actieprijs": 0.99,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/page-vochtig-toiletpapier-of-kleenex-zakdoekjes-of-tissues/3023565",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_82.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023465",
+   "titel": "Alle Andrélon",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-andrelon/3023465",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_18.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023537",
+   "titel": "Alle Aquafresh, Sensodyne of Parodontax",
+   "merk": null,
+   "omschrijving": "M.u.v. Multiverpakkingen",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-aquafresh-sensodyne-of-parodontax/3023537",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_19.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023538",
+   "titel": "Alle Gillette of Kneipp",
+   "merk": null,
+   "omschrijving": "M.u.v. Giftsets en wegwerpmesjes",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-gillette-of-kneipp/3023538",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_28.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023557",
+   "titel": "Alle Sanex of Palmolive",
+   "merk": null,
+   "omschrijving": "M.u.v. Shampoo en handzeep",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-sanex-of-palmolive/3023557",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_44.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023558",
+   "titel": "Alle Nivea",
+   "merk": null,
+   "omschrijving": "M.u.v. Giftsets",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-nivea/3023558",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_40.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023589",
+   "titel": "Alle Syoss of Schauma",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-syoss-of-schauma/3023589",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_47.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023590",
+   "titel": "Alle Listerine of Smyle",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Drogisterij en gezondheid",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-listerine-of-smyle/3023590",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_39.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023553",
+   "titel": "Page sensitive of compleet schoon",
+   "merk": null,
+   "omschrijving": "Pak 6 rollen",
+   "actie": "2+3 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/page-sensitive-of-compleet-schoon/3023553",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_81.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023509",
+   "titel": "Fleuril wasmiddel, Reus wasmiddel & Witte Reus toiletblokken",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2+3 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/fleuril-wasmiddel-reus-wasmiddel-witte-reus-toiletblokken/3023509",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_42.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023511",
+   "titel": "Alle Dreft 3-in-1 spray of Max Power",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2+3 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-dreft-3-in-1-spray-of-max-power/3023511",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_25.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023591",
+   "titel": "Alle Glorix toiletblokken",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2+4 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-glorix-toiletblokken/3023591",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_30.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023515",
+   "titel": "Alle Dreft 3-in-1 spray of Max Power",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-dreft-3-in-1-spray-of-max-power/3023515",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_24.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023516",
+   "titel": "Alle Finish",
+   "merk": null,
+   "omschrijving": "M.u.v. Protector",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-finish/3023516",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_26.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023566",
+   "titel": "Alle Sun, Cif of Glorix zonder bleek",
+   "merk": null,
+   "omschrijving": "M.u.v. Sun vaatwaspoeder",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-sun-cif-of-glorix-zonder-bleek/3023566",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_46.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023586",
+   "titel": "Alle Ariel pods, Lenor wasverzachter of geurparels, Antikal, Ambi Pur of Swiffer",
+   "merk": null,
+   "omschrijving": "M.u.v. Ariel The Big One Color 12 stuks",
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-ariel-pods-lenor-wasverzachter-of-geurparels-antikal-ambi-pur-of-swiffer/3023586",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_20.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023587",
+   "titel": "Alle Glade of Blue Wonder",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "1+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2027-01-03",
+   "categorie": "Huishouden en dieren",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-glade-of-blue-wonder/3023587",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_29.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3024852",
+   "titel": "Alle Hema panty's",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "2+1 gratis",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-27",
+   "categorie": "Non-food en HEMA",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-hema-pantys/3024852",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_98.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023494",
+   "titel": "Grand Marnier, Frangelico, Southern Comfort, Ouzo 12 of Luxardo",
+   "merk": null,
+   "omschrijving": "Fles 700 ml",
+   "actie": "4,00 korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "slijterij",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Overig",
+   "url": "https://www.jumbo.com/aanbiedingen/grand-marnier-frangelico-southern-comfort-ouzo-12-of-luxardo/3023494",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_59.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023567",
+   "titel": "Malibu likeur, Absolut vodka of Havana Club rum",
+   "merk": null,
+   "omschrijving": "Alle flessen à 700-1000 ml",
+   "actie": "4,00 korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "slijterij",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Overig",
+   "url": "https://www.jumbo.com/aanbiedingen/malibu-likeur-absolut-vodka-of-havana-club-rum/3023567",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_76.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023588",
+   "titel": "Alle Malt Whiskies",
+   "merk": null,
+   "omschrijving": "Alle flessen à 500-700 ml",
+   "actie": "25% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "slijterij",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Overig",
+   "url": "https://www.jumbo.com/aanbiedingen/alle-malt-whiskies/3023588",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_77.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3023606",
+   "titel": "Glen Talloch Whisky, Esbjaerg Vodka of Old Captain Rum",
+   "merk": null,
+   "omschrijving": "Fles 1 liter",
+   "actie": "4,00 korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": "slijterij",
+   "geldig_van": "2026-12-14",
+   "geldig_tot": "2026-12-20",
+   "categorie": "Overig",
+   "url": "https://www.jumbo.com/aanbiedingen/glen-talloch-whisky-esbjaerg-vodka-of-old-captain-rum/3023606",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_58.png"
+  },
+  {
    "winkel": "aldi",
    "id": "1200140",
    "titel": "Vegan Oosterse burgers",
@@ -3104,7 +4718,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/vegan-oosterse-burgers-1200140.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1200140_main_cms_3_nl_nl_vegan_oosterse_burgers_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1200140/nl/product_1200140_main_cms_3_nl_nl_vegan_oosterse_burgers_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3121,7 +4735,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/roasted-kipfilet-1200894.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1200894_main_cms_2_nl_nl_roasted_kipfilet_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1200894/nl/product_1200894_main_cms_2_nl_nl_roasted_kipfilet_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3155,7 +4769,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/scones-1201116.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1201116_main_cms_1_nl_nl_scones_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1201116/nl/product_1201116_main_cms_1_nl_nl_scones_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3172,7 +4786,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/sneeuwster-1202396.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1202396_main_cms_2_nl_nl_sneeuwster_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1202396/nl/product_1202396_main_cms_2_nl_nl_sneeuwster_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3206,7 +4820,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/appel-kaneelvla-1202605.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1202605_main_cms_3_nl_nl_appel_kaneelvla_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1202605/nl/product_1202605_main_cms_3_nl_nl_appel_kaneelvla_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3223,7 +4837,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/kogelbiefstuk-1203369.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1203369_main_cms_11_nl_nl_kogelbiefstuk_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1203369/nl/product_1203369_main_cms_11_nl_nl_kogelbiefstuk_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3240,7 +4854,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocoladekransjes-met-musket-1203532.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1203532_main_cms_1_nl_nl_chocoladekransjes_met_musket_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1203532/nl/product_1203532_main_cms_1_nl_nl_chocoladekransjes_met_musket_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3257,7 +4871,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/gemarineerde-zalmfilets-1203643.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1203643_main_cms_2_nl_nl_gemarineerde_zalmfilets_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1203643/nl/product_1203643_main_cms_2_nl_nl_gemarineerde_zalmfilets_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3291,7 +4905,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/chorizo-1205151.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1205151_main_cms_3_nl_nl_chorizo_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1205151/nl/product_1205151_main_cms_3_nl_nl_chorizo_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3308,7 +4922,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/merci-1205176.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1205176_main_cms_24_nl_nl_merci_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1205176/nl/product_1205176_main_cms_24_nl_nl_merci_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3325,7 +4939,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/dikbleek-eucalyptus-1207152.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1207152_main_cms_2_nl_nl_dikbleek_eucalyptus_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1207152/nl/product_1207152_main_cms_2_nl_nl_dikbleek_eucalyptus_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3342,7 +4956,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/goudse-kaas-jong-belegen-48-stuk-1207429.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1207429_main_cms_2_nl_nl_goudse_kaas_jong_belegen_48_stuk_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1207429/nl/product_1207429_main_cms_2_nl_nl_goudse_kaas_jong_belegen_48_stuk_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3376,7 +4990,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/rode-puntpaprikas-1208033.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1208033_main_cms_6_nl_nl_rode_puntpaprika_s_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1208033/nl/product_1208033_main_cms_6_nl_nl_rode_puntpaprika_s_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3410,7 +5024,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Bloemen en planten",
    "url": "https://www.aldi.nl/product/kalanchoe-1209741.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1209741_main_cms_44_nl_nl_kalanchoe_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1209741/nl/product_1209741_main_cms_44_nl_nl_kalanchoe_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3444,7 +5058,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/uitdeelzak-1210756.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1210756_main_cms_1_nl_nl_uitdeelzak_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1210756/nl/product_1210756_main_cms_1_nl_nl_uitdeelzak_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3461,7 +5075,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/ossenworst-1211661.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1211661_main_cms_4_nl_nl_ossenworst_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1211661/nl/product_1211661_main_cms_4_nl_nl_ossenworst_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3478,7 +5092,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/barista-haverdrink-1212079.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1212079_main_cms_5_nl_nl_barista_haverdrink_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1212079/nl/product_1212079_main_cms_5_nl_nl_barista_haverdrink_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3495,7 +5109,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/spinazie-1212537.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1212537_main_cms_2_nl_nl_spinazie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1212537/nl/product_1212537_main_cms_2_nl_nl_spinazie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3512,7 +5126,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/doyenne-du-comice-peren-1212641.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1212641_main_cms_6_nl_nl_doyenne_du_comice_peren_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1212641/nl/product_1212641_main_cms_6_nl_nl_doyenne_du_comice_peren_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3529,7 +5143,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/notenmix-ongebrand-1213548.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1213548_main_cms_4_nl_nl_notenmix_ongebrand_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1213548/nl/product_1213548_main_cms_4_nl_nl_notenmix_ongebrand_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3546,7 +5160,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/matze-crackers-naturel-1216084.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1216084_main_cms_1_nl_nl_matze_crackers_naturel_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216084/nl/product_1216084_main_cms_1_nl_nl_matze_crackers_naturel_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3563,7 +5177,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/badolie-1216258.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1216258_main_cms_7_nl_nl_badolie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216258/nl/product_1216258_main_cms_7_nl_nl_badolie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3580,7 +5194,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/oude-kaas-salade-1216351.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1216351_main_cms_6_nl_nl_oude_kaas_salade_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216351/nl/product_1216351_main_cms_6_nl_nl_oude_kaas_salade_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3597,7 +5211,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/wasverzachter-1217206.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1217206_main_cms_9_nl_nl_wasverzachter_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1217206/nl/product_1217206_main_cms_9_nl_nl_wasverzachter_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3614,7 +5228,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/mini-roombotercroissants-1217819.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1217819_main_cms_1_nl_nl_mini_roombotercroissants_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1217819/nl/product_1217819_main_cms_1_nl_nl_mini_roombotercroissants_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3625,13 +5239,13 @@
    "actie": "OP=OP",
    "actieprijs": 1.49,
    "aantal": 1,
-   "normaalprijs": null,
+   "normaalprijs": 1.25,
    "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-09",
+   "geldig_van": "2026-12-10",
+   "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/oliebollenbakmix-1217890.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1217890_main_cms_1_nl_nl_oliebollenbakmix_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1217890/nl/product_1217890_main_cms_1_nl_nl_oliebollenbakmix_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3648,7 +5262,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/premium-2-laags-keukenpapier-1217937.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1217937_main_cms_15_nl_nl_premium_2_laags_keukenpapier_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1217937/nl/product_1217937_main_cms_15_nl_nl_premium_2_laags_keukenpapier_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3665,7 +5279,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Bloemen en planten",
    "url": "https://www.aldi.nl/product/helleborus-1218312.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1218312_main_cms_1_nl_nl_helleborus_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1218312/nl/product_1218312_main_cms_1_nl_nl_helleborus_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3682,7 +5296,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/jamon-iberico-de-cebo-1218396.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1218396_main_cms_1_nl_nl_jamon_iberico_de_cebo_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1218396/nl/product_1218396_main_cms_1_nl_nl_jamon_iberico_de_cebo_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3716,7 +5330,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/pannenkoeken-1218663.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1218663_main_cms_4_nl_nl_pannenkoeken_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1218663/nl/product_1218663_main_cms_4_nl_nl_pannenkoeken_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3733,7 +5347,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocoladekerstfiguren-1219306.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219306_main_cms_18_nl_nl_chocoladekerstfiguren_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219306/nl/product_1219306_main_cms_18_nl_nl_chocoladekerstfiguren_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3750,7 +5364,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/mandarijnen-1219324.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219324_main_cms_9_nl_nl_mandarijnen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219324/nl/product_1219324_main_cms_9_nl_nl_mandarijnen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3767,7 +5381,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/extra-grote-kruimige-aardappelen-1219453.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219453_main_cms_5_nl_nl_extra_grote_kruimige_aardappelen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219453/nl/product_1219453_main_cms_5_nl_nl_extra_grote_kruimige_aardappelen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3784,7 +5398,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/eetrijpe-avocados-1219606.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219606_main_cms_5_nl_nl_eetrijpe_avocado_s_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219606/nl/product_1219606_main_cms_5_nl_nl_eetrijpe_avocado_s_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3818,7 +5432,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/citroenen-1219783.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219783_main_cms_19_nl_nl_citroenen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219783/nl/product_1219783_main_cms_19_nl_nl_citroenen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3835,7 +5449,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/kakifruit-1219806.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219806_main_cms_13_nl_nl_kakifruit_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219806/nl/product_1219806_main_cms_13_nl_nl_kakifruit_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3852,7 +5466,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/elstar-appels-1219892.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1219892_main_cms_3_nl_nl_elstar_appels_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219892/nl/product_1219892_main_cms_3_nl_nl_elstar_appels_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3869,7 +5483,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/sungold-kiwis-1221119.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1221119_main_cms_5_nl_nl_sungold_kiwi_s_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1221119/nl/product_1221119_main_cms_5_nl_nl_sungold_kiwi_s_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3886,7 +5500,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/boeren-volkoren-meergranen-1221187.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1221187_main_cms_1_nl_nl_boeren_volkoren_meergranen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1221187/nl/product_1221187_main_cms_1_nl_nl_boeren_volkoren_meergranen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3954,7 +5568,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/katenspek-1222323.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1222323_main_cms_4_nl_nl_katenspek_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1222323/nl/product_1222323_main_cms_4_nl_nl_katenspek_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3988,7 +5602,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/schouderkarbonade-1224120.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1224120_main_cms_6_nl_nl_schouderkarbonade_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1224120/nl/product_1224120_main_cms_6_nl_nl_schouderkarbonade_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4005,7 +5619,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/kiprookworst-1225742.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1225742_main_cms_3_nl_nl_kiprookworst_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1225742/nl/product_1225742_main_cms_3_nl_nl_kiprookworst_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4022,7 +5636,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/goudse-geraspte-kaas-48-jong-belegen-1226140.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1226140_main_cms_1_nl_nl_goudse_geraspte_kaas_48_jong_belegen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1226140/nl/product_1226140_main_cms_1_nl_nl_goudse_geraspte_kaas_48_jong_belegen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4039,7 +5653,7 @@
    "geldig_tot": "2026-12-16",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/borrelblokjes-1227117.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1227117_main_cms_6_nl_nl_borrelblokjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1227117/nl/product_1227117_main_cms_6_nl_nl_borrelblokjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4107,7 +5721,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Vogel",
    "url": "https://www.aldi.nl/product/vogelpindakaas-2-pack-1229681.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1229681_main_cms_23_nl_nl_vogelpindakaas_2_pack_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1229681/nl/product_1229681_main_cms_23_nl_nl_vogelpindakaas_2_pack_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4124,7 +5738,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/winterpunch-1229685.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1229685_main_cms_2_nl_nl_winterpunch_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1229685/nl/product_1229685_main_cms_2_nl_nl_winterpunch_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4141,7 +5755,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/kipfilet-of-ham-1229837.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1229837_main_cms_3_nl_nl_kipfilet_of_ham_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1229837/nl/product_1229837_main_cms_3_nl_nl_kipfilet_of_ham_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4175,7 +5789,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/thuringer-braadworsten-1229956.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1229956_main_cms_10_nl_nl_thuringer_braadworsten_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1229956/nl/product_1229956_main_cms_10_nl_nl_thuringer_braadworsten_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4209,7 +5823,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/raclette-spek-1230248.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1230248_main_cms_1_nl_nl_raclette_spek_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1230248/nl/product_1230248_main_cms_1_nl_nl_raclette_spek_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4226,7 +5840,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/gesneden-truffel-in-olie-1230252.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1230252_main_cms_2_nl_nl_gesneden_truffel_in_olie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1230252/nl/product_1230252_main_cms_2_nl_nl_gesneden_truffel_in_olie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4243,7 +5857,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/bloemkoolroosjes-1230346.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1230346_main_cms_4_nl_nl_bloemkoolroosjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1230346/nl/product_1230346_main_cms_4_nl_nl_bloemkoolroosjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4260,7 +5874,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/honing-1230407.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1230407_main_cms_1_nl_nl_honing_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1230407/nl/product_1230407_main_cms_1_nl_nl_honing_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4328,7 +5942,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Pyjama",
    "url": "https://www.aldi.nl/product/flanellen-pyjama-1230900.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1230900_main_cms_28_nl_nl_flanellen_pyjama_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1230900/nl/product_1230900_main_cms_28_nl_nl_flanellen_pyjama_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4362,7 +5976,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/ducttape-1231506.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1231506_main_cms_10_nl_nl_ducttape_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1231506/nl/product_1231506_main_cms_10_nl_nl_ducttape_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4396,7 +6010,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Vogel",
    "url": "https://www.aldi.nl/product/vogelvoer-of-voederautomaat-1232137.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1232137_main_cms_23_nl_nl_vogelvoer_of_voederautomaat_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1232137/nl/product_1232137_main_cms_23_nl_nl_vogelvoer_of_voederautomaat_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4413,7 +6027,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/curryworst-in-pittige-curry-ketchup-1232473.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1232473_main_cms_2_nl_nl_curryworst_in_pittige_curry_ketchup_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1232473/nl/product_1232473_main_cms_2_nl_nl_curryworst_in_pittige_curry_ketchup_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4430,7 +6044,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Huisdier",
    "url": "https://www.aldi.nl/product/dierenspeelgoedset-1232545.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1232545_main_cms_13_nl_nl_dierenspeelgoedset_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1232545/nl/product_1232545_main_cms_13_nl_nl_dierenspeelgoedset_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4447,7 +6061,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/oplaadbare-ledwerklamp-1232660.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1232660_main_cms_14_nl_nl_oplaadbare_ledwerklamp_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1232660/nl/product_1232660_main_cms_14_nl_nl_oplaadbare_ledwerklamp_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4464,7 +6078,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocoladekerstkransjes-1233032.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233032_main_cms_14_nl_nl_chocoladekerstkransjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233032/nl/product_1233032_main_cms_14_nl_nl_chocoladekerstkransjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4481,7 +6095,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/bruisbal-1233858.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233858_main_cms_6_nl_nl_bruisbal_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233858/nl/product_1233858_main_cms_6_nl_nl_bruisbal_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4498,7 +6112,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/douche-of-lichaamsverzorging-1233876.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233876_main_cms_10_nl_nl_douche_of_lichaamsverzorging_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233876/nl/product_1233876_main_cms_10_nl_nl_douche_of_lichaamsverzorging_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4532,7 +6146,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/tonijnfilet-1233985.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233985_main_cms_2_nl_nl_tonijnfilet_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233985/nl/product_1233985_main_cms_2_nl_nl_tonijnfilet_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4549,7 +6163,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/bruschetta-1233990.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233990_main_cms_3_nl_nl_bruschetta_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233990/nl/product_1233990_main_cms_3_nl_nl_bruschetta_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4566,7 +6180,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/mango-plakjes-1233992.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1233992_main_cms_1_nl_nl_mango_plakjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1233992/nl/product_1233992_main_cms_1_nl_nl_mango_plakjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4583,7 +6197,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/tonijn-in-olie-1234100.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1234100_main_cms_1_nl_nl_tonijn_in_olie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1234100/nl/product_1234100_main_cms_1_nl_nl_tonijn_in_olie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4600,7 +6214,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/asperges-1234102.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1234102_main_cms_2_nl_nl_asperges_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1234102/nl/product_1234102_main_cms_2_nl_nl_asperges_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4617,7 +6231,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/gyozas-1234163.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1234163_main_cms_3_nl_nl_gyoza_s_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1234163/nl/product_1234163_main_cms_3_nl_nl_gyoza_s_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4634,7 +6248,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/neusinhaler-1234397.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1234397_main_cms_6_nl_nl_neusinhaler_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1234397/nl/product_1234397_main_cms_6_nl_nl_neusinhaler_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4651,7 +6265,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/rostisterren-1235143.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1235143_main_cms_1_nl_nl_rostisterren_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1235143/nl/product_1235143_main_cms_1_nl_nl_rostisterren_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4668,7 +6282,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/chocoladegelaagde-speculoos-1236110.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1236110_main_cms_4_nl_nl_chocoladegelaagde_speculoos_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1236110/nl/product_1236110_main_cms_4_nl_nl_chocoladegelaagde_speculoos_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4702,7 +6316,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/kokosmat-met-kerstprint-1237776.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1237776_main_cms_27_nl_nl_kokosmat_met_kerstprint_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1237776/nl/product_1237776_main_cms_27_nl_nl_kokosmat_met_kerstprint_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4719,7 +6333,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/vinaigrette-1238146.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1238146_main_cms_3_nl_nl_vinaigrette_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1238146/nl/product_1238146_main_cms_3_nl_nl_vinaigrette_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4753,7 +6367,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Bloemen en planten",
    "url": "https://www.aldi.nl/product/hyacint-in-wax-1238210.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1238210_main_cms_22_nl_nl_hyacint_in_wax_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1238210/nl/product_1238210_main_cms_22_nl_nl_hyacint_in_wax_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4787,7 +6401,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/coca-cola-1238297.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1238297_main_cms_11_nl_nl_coca_cola_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1238297/nl/product_1238297_main_cms_11_nl_nl_coca_cola_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4821,7 +6435,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Vogel",
    "url": "https://www.aldi.nl/product/wintervoedselpakket-1238711.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1238711_main_cms_12_nl_nl_wintervoedselpakket_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1238711/nl/product_1238711_main_cms_12_nl_nl_wintervoedselpakket_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4838,7 +6452,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/kaneelbroodjes-1239561.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1239561_main_cms_1_nl_nl_kaneelbroodjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1239561/nl/product_1239561_main_cms_1_nl_nl_kaneelbroodjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4872,7 +6486,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocolade-kerstman-1240250.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1240250_main_cms_1_nl_nl_chocolade_kerstman_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1240250/nl/product_1240250_main_cms_1_nl_nl_chocolade_kerstman_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4889,7 +6503,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/gevulde-gingerbread-hartjes-1240251.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1240251_main_cms_1_nl_nl_gevulde_gingerbread_hartjes_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1240251/nl/product_1240251_main_cms_1_nl_nl_gevulde_gingerbread_hartjes_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4906,7 +6520,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/melkchocolade-figuren-1240252.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1240252_main_cms_1_nl_nl_melkchocolade_figuren_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1240252/nl/product_1240252_main_cms_1_nl_nl_melkchocolade_figuren_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4991,7 +6605,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/geroosterde-en-gekaramelliseerde-amandelen-1240885.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1240885_main_cms_1_nl_nl_geroosterde_en_gekaramelliseerde_amandelen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1240885/nl/product_1240885_main_cms_1_nl_nl_geroosterde_en_gekaramelliseerde_amandelen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5025,7 +6639,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Huisdier",
    "url": "https://www.aldi.nl/product/dierenmand-1241393.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1241393_main_cms_17_nl_nl_dierenmand_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1241393/nl/product_1241393_main_cms_17_nl_nl_dierenmand_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5042,7 +6656,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/ovencamembert-1241503.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1241503_main_cms_1_nl_nl_ovencamembert_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1241503/nl/product_1241503_main_cms_1_nl_nl_ovencamembert_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5076,7 +6690,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/tangen-of-schroevendraaierset-1243265.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243265_main_cms_22_nl_nl_tangen_of_schroevendraaierset_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243265/nl/product_1243265_main_cms_22_nl_nl_tangen_of_schroevendraaierset_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5093,7 +6707,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/toffifee-kerst-1243279.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243279_main_cms_1_nl_nl_toffifee_kerst_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243279/nl/product_1243279_main_cms_1_nl_nl_toffifee_kerst_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5110,7 +6724,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/gemarineerde-slavinken-1243405.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243405_main_cms_1_nl_nl_gemarineerde_slavinken_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243405/nl/product_1243405_main_cms_1_nl_nl_gemarineerde_slavinken_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5127,7 +6741,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekend: Vers",
    "url": "https://www.aldi.nl/product/mini-komkommers-1243511.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243511_main_cms_1_nl_nl_mini_komkommers_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243511/nl/product_1243511_main_cms_1_nl_nl_mini_komkommers_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5178,7 +6792,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/kerstmix-1243914.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243914_main_cms_1_nl_nl_kerstmix_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243914/nl/product_1243914_main_cms_1_nl_nl_kerstmix_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5195,7 +6809,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocolademelk-lepel-1243933.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1243933_main_cms_3_nl_nl_chocolademelk_lepel_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243933/nl/product_1243933_main_cms_3_nl_nl_chocolademelk_lepel_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5212,7 +6826,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/gehaktballen-1244075.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1244075_main_cms_1_nl_nl_gehaktballen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1244075/nl/product_1244075_main_cms_1_nl_nl_gehaktballen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5229,7 +6843,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Huisdier",
    "url": "https://www.aldi.nl/product/hondenjas-1244559.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1244559_main_cms_54_nl_nl_hondenjas_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1244559/nl/product_1244559_main_cms_54_nl_nl_hondenjas_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5246,7 +6860,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/olijfolie-1244678.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1244678_main_cms_1_nl_nl_olijfolie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1244678/nl/product_1244678_main_cms_1_nl_nl_olijfolie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5263,7 +6877,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Vogel",
    "url": "https://www.aldi.nl/product/vogelvetbollen-1244695.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1244695_main_cms_2_nl_nl_vogelvetbollen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1244695/nl/product_1244695_main_cms_2_nl_nl_vogelvetbollen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5297,7 +6911,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/deurmat-1245010.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245010_main_cms_34_nl_nl_deurmat_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245010/nl/product_1245010_main_cms_34_nl_nl_deurmat_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5314,7 +6928,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/extra-mager-rundergehakt-1245118.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245118_main_cms_6_nl_nl_extra_mager_rundergehakt_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245118/nl/product_1245118_main_cms_6_nl_nl_extra_mager_rundergehakt_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5331,7 +6945,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/premium-pilsener-6-pack-1245448.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245448_main_cms_3_nl_nl_premium_pilsener_6_pack_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245448/nl/product_1245448_main_cms_3_nl_nl_premium_pilsener_6_pack_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5348,7 +6962,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/draught-stout-1245449.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245449_main_cms_1_nl_nl_draught_stout_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245449/nl/product_1245449_main_cms_1_nl_nl_draught_stout_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5365,7 +6979,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/speculaastopping-1245790.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245790_main_cms_1_nl_nl_speculaastopping_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245790/nl/product_1245790_main_cms_1_nl_nl_speculaastopping_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5382,7 +6996,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/effectspray-1245827.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245827_main_cms_5_nl_nl_effectspray_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245827/nl/product_1245827_main_cms_5_nl_nl_effectspray_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5399,7 +7013,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/kerst-inpakpapier-1245829.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245829_main_cms_35_nl_nl_kerst_inpakpapier_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245829/nl/product_1245829_main_cms_35_nl_nl_kerst_inpakpapier_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5416,7 +7030,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/geurkaars-in-glas-1245879.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245879_main_cms_18_nl_nl_geurkaars_in_glas_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245879/nl/product_1245879_main_cms_18_nl_nl_geurkaars_in_glas_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5433,7 +7047,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/aa-of-aaa-batterijen-50-pack-1245977.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1245977_main_cms_11_nl_nl_aa_of_aaa_batterijen_50_pack_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1245977/nl/product_1245977_main_cms_11_nl_nl_aa_of_aaa_batterijen_50_pack_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5450,7 +7064,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/agenda-1246047.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246047_main_cms_55_nl_nl_agenda_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246047/nl/product_1246047_main_cms_55_nl_nl_agenda_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5501,7 +7115,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/massagemat-1246055.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246055_main_cms_20_nl_nl_massagemat_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246055/nl/product_1246055_main_cms_20_nl_nl_massagemat_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5518,7 +7132,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/massageapparaat-1246057.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246057_main_cms_34_nl_nl_massageapparaat_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246057/nl/product_1246057_main_cms_34_nl_nl_massageapparaat_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5552,7 +7166,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Slaapkamer",
    "url": "https://www.aldi.nl/product/cashmere-touch-deken-1246061.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246061_main_cms_35_nl_nl_cashmere_touch_deken_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246061/nl/product_1246061_main_cms_35_nl_nl_cashmere_touch_deken_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5569,7 +7183,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Pyjama",
    "url": "https://www.aldi.nl/product/flanellen-pyjama-1246064.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246064_main_cms_5_nl_nl_flanellen_pyjama_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246064/nl/product_1246064_main_cms_5_nl_nl_flanellen_pyjama_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5586,7 +7200,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Pyjama",
    "url": "https://www.aldi.nl/product/flanellen-badjas-1246070.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246070_main_cms_7_nl_nl_flanellen_badjas_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246070/nl/product_1246070_main_cms_7_nl_nl_flanellen_badjas_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5637,7 +7251,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/cadeaufolie-1246136.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246136_main_cms_7_nl_nl_cadeaufolie_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246136/nl/product_1246136_main_cms_7_nl_nl_cadeaufolie_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5654,7 +7268,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/geurkaars-in-glas-1246141.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246141_main_cms_9_nl_nl_geurkaars_in_glas_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246141/nl/product_1246141_main_cms_9_nl_nl_geurkaars_in_glas_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5688,7 +7302,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Kerstcadeaus",
    "url": "https://www.aldi.nl/product/cadeaupakket-1246204.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246204_main_cms_14_nl_nl_cadeaupakket_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246204/nl/product_1246204_main_cms_14_nl_nl_cadeaupakket_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5705,7 +7319,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/boren-of-bitset-1246293.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246293_main_cms_19_nl_nl_boren_of_bitset_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246293/nl/product_1246293_main_cms_19_nl_nl_boren_of_bitset_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5722,7 +7336,7 @@
    "geldig_tot": "2026-12-18",
    "categorie": "Pyjama",
    "url": "https://www.aldi.nl/product/lederen-instapslippers-1246296.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246296_main_cms_4_nl_nl_lederen_instapslippers_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246296/nl/product_1246296_main_cms_4_nl_nl_lederen_instapslippers_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5739,7 +7353,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/taart-1246305.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246305_main_cms_4_nl_nl_taart_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246305/nl/product_1246305_main_cms_4_nl_nl_taart_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5756,7 +7370,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Huisdier",
    "url": "https://www.aldi.nl/product/dierenmat-1246308.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246308_main_cms_6_nl_nl_dierenmat_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246308/nl/product_1246308_main_cms_6_nl_nl_dierenmat_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5773,7 +7387,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/winterwerkhandschoenen-1246317.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246317_main_cms_64_nl_nl_winterwerkhandschoenen_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246317/nl/product_1246317_main_cms_64_nl_nl_winterwerkhandschoenen_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5824,7 +7438,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/ratelklemmenset-2-pack-1246381.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246381_main_cms_3_nl_nl_ratelklemmenset_2_pack_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246381/nl/product_1246381_main_cms_3_nl_nl_ratelklemmenset_2_pack_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5858,7 +7472,7 @@
    "geldig_tot": "2026-12-15",
    "categorie": "Gereedschap",
    "url": "https://www.aldi.nl/product/deurstop-of-wig-1246386.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/product_1246386_main_cms_7_nl_nl_deurstop_of_wig_cw01_2024"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1246386/nl/product_1246386_main_cms_7_nl_nl_deurstop_of_wig_cw01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5926,7 +7540,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/knoflook-of-kruidenboter-baguette-91200219.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91200219_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91200219/nl/91200219_week50.png"
   },
   {
    "winkel": "aldi",
@@ -5943,7 +7557,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/hollandse-stamppotmaaltijd-91200454.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91200454_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91200454/nl/91200454_week50.png"
   },
   {
    "winkel": "aldi",
@@ -5960,7 +7574,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/water-met-smaak-6-pack-91201517.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91201517_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91201517/nl/91201517_week50.png"
   },
   {
    "winkel": "aldi",
@@ -5977,7 +7591,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/cup-a-soup-3-pack-91202448.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91202448_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91202448/nl/91202448_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6011,7 +7625,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/el-arbol-cabernet-sauvignon-en-chardonnay-91207372.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91207372_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91207372/nl/91207372_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6028,7 +7642,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/filterkoffie-91207709.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91207709_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91207709/nl/91207709_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6045,7 +7659,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/kinderchampagne-91211946.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91211946_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91211946/nl/91211946_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6079,7 +7693,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/stroopwafels-91213005.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91213005_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91213005/nl/91213005_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6147,7 +7761,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/ice-tea-91216190.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91216190_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91216190/nl/91216190_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6164,7 +7778,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/deodorant-91216616.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91216616_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91216616/nl/91216616_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6181,7 +7795,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/york-been-of-slagersachterham-91217770.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91217770_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91217770/nl/91217770_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6198,7 +7812,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/el-arbol-carmenere-reserva-en-viognier-reserva-91218163.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91218163_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91218163/nl/91218163_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6215,7 +7829,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/jam-91220701.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91220701_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91220701/nl/91220701_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6232,7 +7846,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/btween-repen-91221108.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91221108_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91221108/nl/91221108_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6266,7 +7880,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/speciaalbier-4-pack-91224829.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91224829_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91224829/nl/91224829_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6300,7 +7914,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/magere-of-volle-kwark-91225667.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91225667_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91225667/nl/91225667_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6351,7 +7965,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/ruby-of-witte-port-91228381.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91228381_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91228381/nl/91228381_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6368,7 +7982,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/kaasspread-91228995.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91228995_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91228995/nl/91228995_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6419,7 +8033,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/fijne-of-grove-volkoren-havermout-91229347.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91229347_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91229347/nl/91229347_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6487,7 +8101,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/kersthangers-of-koekjes-91233041.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91233041_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91233041/nl/91233041_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6521,7 +8135,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/crunchy-flakes-91233463.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91233463_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91233463/nl/91233463_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6555,7 +8169,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Vlees, vis en vega",
    "url": "https://www.aldi.nl/product/gehaktschnitzels-91235171.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91235171_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91235171/nl/91235171_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6572,7 +8186,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/koffiecups-91235549.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91235549_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91235549/nl/91235549_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6606,7 +8220,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/mini-bites-91237818.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91237818_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91237818/nl/91237818_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6657,7 +8271,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/ragout-champignon-of-kip-91240076.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91240076_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91240076/nl/91240076_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6691,7 +8305,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/melk-of-witte-chocolade-91242064.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91242064_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91242064/nl/91242064_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6742,7 +8356,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/chips-91243911.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91243911_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91243911/nl/91243911_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6776,7 +8390,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/chocobomb-91243938.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91243938_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91243938/nl/91243938_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6844,7 +8458,7 @@
    "geldig_tot": "2026-12-13",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/american-cookies-91245923.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91245923_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91245923/nl/91245923_week50.png"
   },
   {
    "winkel": "aldi",
@@ -6861,7 +8475,7 @@
    "geldig_tot": "2026-12-17",
    "categorie": "Weekend: A-merken voor ALDI-prijzen",
    "url": "https://www.aldi.nl/product/crush-of-whisky-cola-91245987.html",
-   "afbeelding": "https://s7g10.scene7.com/is/image/aldinord/91245987_week50"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91245987/nl/91245987_week50.png"
   },
   {
    "winkel": "aldi",
@@ -8402,6 +10016,23 @@
    "actie": "2 voor €4,00",
    "actieprijs": 4,
    "aantal": 2,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-06",
+   "geldig_tot": "2026-12-12",
+   "categorie": "Gekoeld en diepvries",
+   "url": "https://webwinkel.poiesz-supermarkten.nl/aanbiedingen",
+   "afbeelding": null
+  },
+  {
+   "winkel": "poiesz",
+   "id": "132602",
+   "titel": "Sushi 4You Ayumi",
+   "merk": null,
+   "omschrijving": "pak à 430 gram",
+   "actie": "€7,00 per pak",
+   "actieprijs": 7,
+   "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-06",
@@ -10983,13 +12614,13 @@
    "titel": "Braadworsten",
    "merk": null,
    "omschrijving": "400 g",
-   "actie": "nieuwe lage prijs",
+   "actie": null,
    "actieprijs": 3.16,
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-12-04",
-   "geldig_tot": null,
+   "geldig_van": "2026-12-10",
+   "geldig_tot": "2026-12-13",
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/braadworsten/p11558768",
    "afbeelding": "https://www.lidl.nl/assets/gcpb4085ec417d34da09d2036710348addf.png"
@@ -11282,1961 +12913,6 @@
    "categorie": "P+F",
    "url": "https://www.lidl.nl/p/kerstster-in-rendierpot/p11499200",
    "afbeelding": "https://www.lidl.nl/assets/gcpd015b5d7da5f493185ec487de3f4ec05.png"
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p1-1",
-   "titel": "7 t/m 13 december 2026",
-   "merk": null,
-   "omschrijving": "normaal 4.89-5.99",
-   "actie": "1.49 per stuk",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/1",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p1-2",
-   "titel": "Alle Hertog 750-900 ml",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "tot wel 75% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/1",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p2-1",
-   "titel": "AH Gemengd gehakt 500 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2.29 per stuk",
-   "actieprijs": 2.29,
-   "aantal": 1,
-   "normaalprijs": 4.59,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/2",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p3-1",
-   "titel": "Alle appels en peren op schaal",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 3.99",
-   "actieprijs": 3.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/3",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p4-1",
-   "titel": "Alle AH Soep verspakketten",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.19-4.99",
-   "actie": "€1 korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/4",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p4-2",
-   "titel": "AH Witlof 4 stuks ^ Minimaal 600 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "1.49 per zak",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": 2.29,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/4",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p4-3",
-   "titel": "AH Hand- en perssinaasappelen 2 kilo en bloedsinaasappelen 1.3 kilo",
-   "merk": null,
-   "omschrijving": "normaal 2.75-3.49",
-   "actie": "voor 2.49",
-   "actieprijs": 2.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/4",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p5-1",
-   "titel": "AH Blauwe bessen 300 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "3.99 per bak",
-   "actieprijs": 3.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/5",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p5-2",
-   "titel": "Alle AH Frambozen 125-225 gram",
-   "merk": null,
-   "omschrijving": "actieprijzen 4.03-5.98",
-   "actie": "2e halve prijs",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/5",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p5-3",
-   "titel": "AH Kaki fruit",
-   "merk": null,
-   "omschrijving": "Los",
-   "actie": "2+2 gratis",
-   "actieprijs": 1.78,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/5",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p5-4",
-   "titel": "AH Mango",
-   "merk": null,
-   "omschrijving": "Los",
-   "actie": "1.49 per stuk",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": 1.99,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/5",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p6-1",
-   "titel": "AH Prei",
-   "merk": null,
-   "omschrijving": "Los",
-   "actie": "2 voor 0.99",
-   "actieprijs": 0.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/6",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p6-2",
-   "titel": "AH Finest red Nederlandse trostomaten 450 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2.29 per bak",
-   "actieprijs": 2.29,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/6",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p6-3",
-   "titel": "AH Biologisch rode bieten gekookt 500 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.99 per zak",
-   "actieprijs": 0.99,
-   "aantal": 1,
-   "normaalprijs": 1.49,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/6",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p7-1",
-   "titel": "AH Winterpeen 1 kilo",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.99 per zak",
-   "actieprijs": 0.99,
-   "aantal": 1,
-   "normaalprijs": 1.39,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/7",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p8-1",
-   "titel": "Alle Hak in potten en pakken",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.70-9.98",
-   "actie": "2+2 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/8",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p8-2",
-   "titel": "Alle AH Bapao*",
-   "merk": null,
-   "omschrijving": "normaal 3.57-3.87",
-   "actie": "3 voor 2.75",
-   "actieprijs": 2.75,
-   "aantal": 3,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/8",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p8-3",
-   "titel": "AH Boerenkool 300 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2 voor 2.49",
-   "actieprijs": 2.49,
-   "aantal": 2,
-   "normaalprijs": 2.19,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/8",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p8-4",
-   "titel": "AH Scharrelkipfilet 2 stuks en -haasjes 300 gram",
-   "merk": null,
-   "omschrijving": "normaal 4.49-5.49",
-   "actie": "voor 3.99",
-   "actieprijs": 3.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/8",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p8-5",
-   "titel": "Alle De Vegetarische Slager",
-   "merk": null,
-   "omschrijving": "actieprijzen 0.99-3.14",
-   "actie": "50% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/8",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p9-1",
-   "titel": "AH Bakkersbrood Les Pains Boulogne heel",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "1.49 per stuk",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": 2.39,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/9",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p10-1",
-   "titel": "Alle AH Bakkersbrood vloerbrood heel Vers uit onze oven",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2 voor 3.49",
-   "actieprijs": 3.49,
-   "aantal": 2,
-   "normaalprijs": 2.69,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/10",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p10-2",
-   "titel": "AH Triangel meergranen bruin Vers uit onze oven",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.49 per stuk",
-   "actieprijs": 0.49,
-   "aantal": 1,
-   "normaalprijs": 0.69,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/10",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p10-3",
-   "titel": "AH Roomboterappel- en crèmebrûléeflappen Vers uit onze oven",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2 voor 1.49",
-   "actieprijs": 1.49,
-   "aantal": 2,
-   "normaalprijs": 0.99,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/10",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p11-1",
-   "titel": "200 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "1.89 per stuk",
-   "actieprijs": 1.89,
-   "aantal": 1,
-   "normaalprijs": 2.89,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/11",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-1",
-   "titel": "Alle AH Salades 175 gram",
-   "merk": null,
-   "omschrijving": "normaal 3.98-6.58",
-   "actie": "2 voor 3.75",
-   "actieprijs": 3.75,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-2",
-   "titel": "Alle Philadelphia 145-200 gram",
-   "merk": null,
-   "omschrijving": "normaal 5.98-6.98",
-   "actie": "2 voor 3.79",
-   "actieprijs": 3.79,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-3",
-   "titel": "Alle Milner 150 gram",
-   "merk": null,
-   "omschrijving": "normaal 5.58-7.38",
-   "actie": "2 voor 3.99",
-   "actieprijs": 3.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-4",
-   "titel": "Alle AH Scharrelkipfiletvleeswaren van de versafdeling",
-   "merk": null,
-   "omschrijving": "normaal 2.72-3.16",
-   "actie": "2.39 per 100 gram",
-   "actieprijs": 2.39,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-5",
-   "titel": "Alle AH Grillworst in plakjes van de versafdeling",
-   "merk": null,
-   "omschrijving": "normaal 2.15-2.54",
-   "actie": "1.69 per 100 gram",
-   "actieprijs": 1.69,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p12-6",
-   "titel": "Alle AH Kaas van de boerderij",
-   "merk": null,
-   "omschrijving": "actieprijzen per kilo 13.37-21.77",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/12",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p13-1",
-   "titel": "Alle AH Pancakes en pannenkoeken 8 stuks",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.29-2.89",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/13",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p14-1",
-   "titel": "Alle Blue Band en Croma vloeibaar 450 ml en wikkels",
-   "merk": null,
-   "omschrijving": "actieprijzen 1.99-4.49",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/14",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p14-2",
-   "titel": "Alle AH Roomboter 250 gram",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.28-5.08",
-   "actie": "2e halve prijs",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/14",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p14-3",
-   "titel": "Alle Mona",
-   "merk": null,
-   "omschrijving": "normaal 3.98-5.38",
-   "actie": "2 voor 3.49",
-   "actieprijs": 3.49,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/14",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p14-4",
-   "titel": "Alle Optimel drinkyoghurt literpakken",
-   "merk": null,
-   "omschrijving": "normaal 1.79-2.49",
-   "actie": "0.99 per stuk",
-   "actieprijs": 0.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/14",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p15-1",
-   "titel": "Altijd laag! De Zaanse Hoeve Jong 48+ plakken Pak 190 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 2.15",
-   "actieprijs": 2.15,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/15",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-1",
-   "titel": "AH Rijstwafels naturel Pak 130 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 0.62",
-   "actieprijs": 0.62,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-2",
-   "titel": "AH Luchtige crackers volkorenmeel Pak 250 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 1.19",
-   "actieprijs": 1.19,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-3",
-   "titel": "AH Zuivelspread naturel Bakje 200 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 1.35",
-   "actieprijs": 1.35,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-4",
-   "titel": "AH Schouderham Pakje 150 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 1.49",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-5",
-   "titel": "AH Salami Pakje 150 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 1.76",
-   "actieprijs": 1.76,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p16-6",
-   "titel": "AH Filet americain naturel Bakje 150 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 1.99",
-   "actieprijs": 1.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/16",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p17-1",
-   "titel": "Alle Honig droge mixen",
-   "merk": null,
-   "omschrijving": "actieprijzen 1.89-3.59",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/17",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-1",
-   "titel": "Alle Go-Tan sauzen",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.25-4.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-2",
-   "titel": "Alle Rio Mare",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.59-8.89",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-3",
-   "titel": "Alle Unox soep in zak",
-   "merk": null,
-   "omschrijving": "actieprijzen 6.58-11.50",
-   "actie": "2+2 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-4",
-   "titel": "Alle Yum Yum",
-   "merk": null,
-   "omschrijving": "actieprijzen 0.65-2.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-5",
-   "titel": "Alle Grand'Italia",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.38-7.48",
-   "actie": "2e halve prijs",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-6",
-   "titel": "Alle Iglo Viskraam",
-   "merk": null,
-   "omschrijving": "actieprijzen 7.48-13.33",
-   "actie": "2e halve prijs",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p18-7",
-   "titel": "Alle LU minicrackers",
-   "merk": null,
-   "omschrijving": "normaal 4.38-4.58",
-   "actie": "2 voor 3.49",
-   "actieprijs": 3.49,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/18",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p19-1",
-   "titel": "Alle M&M's of Maltesers 273-367 gram",
-   "merk": null,
-   "omschrijving": "normaal 5.49-5.99",
-   "actie": "4.49 per stuk",
-   "actieprijs": 4.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/19",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p19-2",
-   "titel": "Alle Cheetos 100-130 gram en Lay's Bugles 125 gram",
-   "merk": null,
-   "omschrijving": "normaal 3.98-4.58",
-   "actie": "2 voor 2.99",
-   "actieprijs": 2.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/19",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p19-3",
-   "titel": "Alle Lay's Gourmet",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "1+1 gratis",
-   "actieprijs": 2.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/19",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p19-4",
-   "titel": "Alle Haribo 160-260 gram",
-   "merk": null,
-   "omschrijving": "normaal 1.99-2.29",
-   "actie": "1.69 per stuk",
-   "actieprijs": 1.69,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/19",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-1",
-   "titel": "Alle Dr. Oetker Suprema",
-   "merk": null,
-   "omschrijving": "actieprijzen 5.49-5.69",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-2",
-   "titel": "Alle Oreo koek",
-   "merk": null,
-   "omschrijving": "actieprijzen 0.89-2.62",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-3",
-   "titel": "Alle XXL Nutrition zuivel",
-   "merk": null,
-   "omschrijving": "normaal 1.79-2.49",
-   "actie": "1.49 per stuk",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-4",
-   "titel": "Alle Ritter Sport repen",
-   "merk": null,
-   "omschrijving": "normaal 4.38-5.58",
-   "actie": "2 voor 2.99",
-   "actieprijs": 2.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-5",
-   "titel": "Alle Oatly! literpakken",
-   "merk": null,
-   "omschrijving": "normaal 5.18-7.98",
-   "actie": "2 voor 3.99",
-   "actieprijs": 3.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p20-6",
-   "titel": "Alle Wicky drinkpakjes",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "25% korting",
-   "actieprijs": 1.72,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/20",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p22-1",
-   "titel": "3 doosjes",
-   "merk": null,
-   "omschrijving": "normaal 14.25-14.97",
-   "actie": "voor 8.99",
-   "actieprijs": 8.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/22",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p22-2",
-   "titel": "Alle biologische en fairtrade thee",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.10-25.98",
-   "actie": "2+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/22",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p22-3",
-   "titel": "Alle Douwe Egberts Excellent",
-   "merk": null,
-   "omschrijving": "actieprijzen 4.87-17.24",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/22",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p22-4",
-   "titel": "Alle Australian",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.99-12.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/22",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p23-1",
-   "titel": "Alle Heineken, Brand of Birra Moretti multipacks of kratten*/**",
-   "merk": null,
-   "omschrijving": "actieprijzen 4.64-19.94",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/23",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p24-1",
-   "titel": "Alle Tripel Karmeliet of LeFort multipacks",
-   "merk": null,
-   "omschrijving": "actieprijzen 6.74-13.49",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/24",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p24-2",
-   "titel": "Alle Stormhoek of Sol y Nieve witte wijnen*** Zuid-Afrika/Spanje",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "3.99 per fles",
-   "actieprijs": 3.99,
-   "aantal": 1,
-   "normaalprijs": 5.29,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/24",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p24-3",
-   "titel": "Alle craft frisdranken 250-330 ml",
-   "merk": null,
-   "omschrijving": "actieprijzen 0.89-2.45",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/24",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p25-1",
-   "titel": "Alle Karvan Cévitam",
-   "merk": null,
-   "omschrijving": "normaal 7.98-8.58",
-   "actie": "2 voor 5.99",
-   "actieprijs": 5.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/25",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p25-2",
-   "titel": "Alle Red Bull 250 ml*",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "4 voor 5.49",
-   "actieprijs": 5.49,
-   "aantal": 4,
-   "normaalprijs": 1.75,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/25",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p25-3",
-   "titel": "Alle Affligem of Texels multipacks*",
-   "merk": null,
-   "omschrijving": "actieprijzen 5.54-8.54",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/25",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p25-4",
-   "titel": "Alle herfst- of winterbieren multipacks",
-   "merk": null,
-   "omschrijving": "actieprijzen 5.24-7.49",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/25",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p26-1",
-   "titel": "Alle A-merk haarverzorging en -styling",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.19-19.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/26",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p27-1",
-   "titel": "Alle Listerine en Prodent",
-   "merk": null,
-   "omschrijving": "actieprijzen 1.85-7.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/27",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p27-2",
-   "titel": "Alle Robijn wasverzachters t/m 39 wasbeurten",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2 voor 6.99",
-   "actieprijs": 6.99,
-   "aantal": 2,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/27",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p27-3",
-   "titel": "Alle HG",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.92-13.34",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/27",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p27-4",
-   "titel": "Alle A-merk allesreinigers en schoonmaaksprays",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.50-49.97",
-   "actie": "2+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/27",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p27-5",
-   "titel": "Alle Lenor",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "4.99 per stuk",
-   "actieprijs": 4.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/27",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p28-1",
-   "titel": "Alle Ariel pods+ en liquid+",
-   "merk": null,
-   "omschrijving": "actieprijzen 33.18-55.98",
-   "actie": "2+3 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/28",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p28-2",
-   "titel": "Alle Oral-B elektrisch poetsen",
-   "merk": null,
-   "omschrijving": "actieprijzen 10.79-85.49",
-   "actie": "55% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/28",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p29-1",
-   "titel": "Alle Edet toiletpapier 16 en 24 rollen en Nalys",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.69-17.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/29",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p30-1",
-   "titel": "Alle Dove en Axe",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.69-11.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/30",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p30-2",
-   "titel": "Alle Reus wasmiddelen t/m 23 wasbeurten en Fleuril",
-   "merk": null,
-   "omschrijving": "actieprijzen 7.98-49.98",
-   "actie": "2+3 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/30",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p30-3",
-   "titel": "Alle WC-Eend",
-   "merk": null,
-   "omschrijving": "actieprijzen 3.75-5.99",
-   "actie": "1+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/30",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p30-4",
-   "titel": "Alle Dreft handafwas 350-520 ml",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "4 voor 9.99",
-   "actieprijs": 9.99,
-   "aantal": 4,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/30",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p30-5",
-   "titel": "Alle Sun vaatwascapsules en Finish",
-   "merk": null,
-   "omschrijving": "actieprijzen 8.58-66.98",
-   "actie": "2+3 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/30",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p31-1",
-   "titel": "AH Excellent feeststol 750 gram",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "2.99 per stuk",
-   "actieprijs": 2.99,
-   "aantal": 1,
-   "normaalprijs": 4.99,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/31",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p32-1",
-   "titel": "Alle A-merk zoet broodbeleg en pindakaas*",
-   "merk": null,
-   "omschrijving": "actieprijzen 2.58-15.98",
-   "actie": "2+1 gratis",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/32",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p33-1",
-   "titel": "Alle rode wijnen tot 0.75 liter*",
-   "merk": null,
-   "omschrijving": "actieprijzen 1.49-29.24",
-   "actie": "25% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/33",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p34-1",
-   "titel": "Inclusief afzuigs ysteem.",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/34",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p35-1",
-   "titel": "AH Excellent tafellakens 140 x 240 cm",
-   "merk": null,
-   "omschrijving": "op=op · actieprijzen 9.99-14.99",
-   "actie": "voor 9.99",
-   "actieprijs": 9.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/35",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p35-2",
-   "titel": "AH Excellent servies met gouden rand",
-   "merk": null,
-   "omschrijving": "op=op · actieprijzen 2.99-7.99",
-   "actie": "voor 2.99",
-   "actieprijs": 2.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/35",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p35-3",
-   "titel": "AH Excellent servies met bloemen",
-   "merk": null,
-   "omschrijving": "op=op · actieprijzen 1.49-3.99",
-   "actie": "voor 1.49",
-   "actieprijs": 1.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/35",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p35-4",
-   "titel": "Alle AH Feestrozen",
-   "merk": null,
-   "omschrijving": "actieprijzen 7.00-8.50",
-   "actie": "€1 korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/35",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p35-5",
-   "titel": "AH Kerstster in pot potmaat Ø 12 cm",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "5.99 per stuk",
-   "actieprijs": 5.99,
-   "aantal": 1,
-   "normaalprijs": 6.99,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/35",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p36-1",
-   "titel": "Blue Home broodrooster beige ^ Inclusief kruimellade",
-   "merk": null,
-   "omschrijving": "op=op",
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/36",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p36-2",
-   "titel": "Blue Home waterkoker beige ^ 1.7 liter ^ Inclusief uitneembaar anti-kalkfilter",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/36",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p36-3",
-   "titel": "Blue Home melkopschuimer met kan beige ^ Vaatwasserbestendige glazen kan",
-   "merk": null,
-   "omschrijving": "op=op",
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/36",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p36-4",
-   "titel": "Blue Home nutri blender beige ^ Inclusief 2 to-go tritanbekers met deksel",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/36",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p36-5",
-   "titel": "Blue Home airfryer 6 liter beige ^ Met 10 programma's",
-   "merk": null,
-   "omschrijving": "op=op",
-   "actie": "0.00 per stuk",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/36",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p37-1",
-   "titel": "AH Excellent winter wonder reuzenrad",
-   "merk": null,
-   "omschrijving": "op=op",
-   "actie": "voor 19.99",
-   "actieprijs": 19.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/37",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p37-2",
-   "titel": "AH Excellent winterdorp ijstaart",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 9.99",
-   "actieprijs": 9.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/37",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p37-3",
-   "titel": "AH Excellent winter wonder trein",
-   "merk": null,
-   "omschrijving": "op=op",
-   "actie": "voor 19.99",
-   "actieprijs": 19.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/37",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p37-4",
-   "titel": "Laatste week sparen.",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 0.49",
-   "actieprijs": 0.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/37",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p37-5",
-   "titel": "Dummy",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "voor 0.00",
-   "actieprijs": 0,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/37",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p38-1",
-   "titel": "Inclusief accessoireset.",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "299.00 per set",
-   "actieprijs": 299,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/38",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p38-2",
-   "titel": "Espressomachine 1200 Series EP1200/00 ^ Intuïtief touchscreen om koffie aan te passen",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "219.00 per stuk",
-   "actieprijs": 219,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/38",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p39-1",
-   "titel": "Gratis bezorging",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "75.00 per set",
-   "actieprijs": 75,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/39",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p39-2",
-   "titel": "16-delige porseleinen serviesset Voor 4 personen ^ A-grade hotelporselein Kleuropties:",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "49.00 per set",
-   "actieprijs": 49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/39",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p39-3",
-   "titel": "8-delige wijnglazenset Tulip ^ Tijdloos design dat aroma en smaak versterkt",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "29.00 per set",
-   "actieprijs": 29,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/39",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p39-4",
-   "titel": "Wijnkoelkast Tot 28 wijnflessen º º ^ Koelen van 5 C tot 18 C in twee zones",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "299.00 per stuk",
-   "actieprijs": 299,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/39",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p40-1",
-   "titel": "Gratis bezorging",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "35.99 per set",
-   "actieprijs": 35.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/40",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p40-2",
-   "titel": "Parfum voor haar Bijv. Marc Jacobs Daisy love eau de parfum 50 ml",
-   "merk": null,
-   "omschrijving": "actieprijzen 26.99-72.99",
-   "actie": "39.99 per stuk",
-   "actieprijs": 39.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/40",
-   "afbeelding": null
-  },
-  {
-   "winkel": "ah",
-   "id": "bonus-week-50-2026-p40-3",
-   "titel": "Parfum voor hem Bijv. Viktor & Rolf Spicebomb Extreme eau de parfum 50 ml",
-   "merk": null,
-   "omschrijving": "actieprijzen 37.99-49.99",
-   "actie": "49.99 per stuk",
-   "actieprijs": 49.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-07",
-   "geldig_tot": "2026-12-13",
-   "categorie": null,
-   "url": "https://folder.ah.nl/bonus-week-50-2026/page/40",
-   "afbeelding": null
   }
  ]
 }
