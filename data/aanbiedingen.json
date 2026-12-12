@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2026-12-11T21:56:25.218Z",
- "datum": "2026-12-11",
+ "opgehaald_op": "2026-12-12T20:42:24.210Z",
+ "datum": "2026-12-12",
  "winkels": {
   "jumbo": {
    "ok": true,
    "aantal": 275,
-   "ms": 3201
+   "ms": 1656
   },
   "aldi": {
    "ok": true,
    "aantal": 223,
-   "ms": 1911
+   "ms": 860
   },
   "poiesz": {
    "ok": true,
    "aantal": 201,
-   "ms": 1650
+   "ms": 1641
   },
   "lidl": {
    "ok": true,
    "aantal": 59,
-   "ms": 861
+   "ms": 1156
   },
   "ah": {
    "ok": true,
    "aantal": 266,
-   "ms": 5038
+   "ms": 2
   }
  },
  "aanbiedingen": [
