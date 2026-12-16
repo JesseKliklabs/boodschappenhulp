@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2026-12-14T22:32:41.641Z",
- "datum": "2026-12-14",
+ "opgehaald_op": "2026-12-16T01:07:50.187Z",
+ "datum": "2026-12-16",
  "winkels": {
   "jumbo": {
    "ok": true,
-   "aantal": 142,
-   "ms": 2351
+   "aantal": 137,
+   "ms": 987
   },
   "aldi": {
    "ok": true,
    "aantal": 203,
-   "ms": 1242
+   "ms": 272
   },
   "poiesz": {
    "ok": true,
    "aantal": 189,
-   "ms": 1720
+   "ms": 1630
   },
   "lidl": {
    "ok": true,
    "aantal": 60,
-   "ms": 936
+   "ms": 742
   },
   "ah": {
    "ok": true,
    "aantal": 151,
-   "ms": 514
+   "ms": 274
   }
  },
  "aanbiedingen": [
@@ -507,57 +507,6 @@
   },
   {
    "winkel": "jumbo",
-   "id": "3025233",
-   "titel": "Pitahaya",
-   "merk": null,
-   "omschrijving": "Los, per stuk",
-   "actie": "voor 4,99",
-   "actieprijs": 4.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "winkel",
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-27",
-   "categorie": "Aardappelen, groente en fruit",
-   "url": "https://www.jumbo.com/aanbiedingen/pitahaya/3025233",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_101.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3025235",
-   "titel": "Lychees",
-   "merk": null,
-   "omschrijving": "Net 500 gram",
-   "actie": "voor 2,99",
-   "actieprijs": 2.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "winkel",
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-27",
-   "categorie": "Aardappelen, groente en fruit",
-   "url": "https://www.jumbo.com/aanbiedingen/lychees/3025235",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_102.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3025236",
-   "titel": "Nashipeer",
-   "merk": null,
-   "omschrijving": "Schaal 2 stuks",
-   "actie": "voor 2,49",
-   "actieprijs": 2.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "winkel",
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-27",
-   "categorie": "Aardappelen, groente en fruit",
-   "url": "https://www.jumbo.com/aanbiedingen/nashipeer/3025236",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_103.png"
-  },
-  {
-   "winkel": "jumbo",
    "id": "3025238",
    "titel": "Granaatappel",
    "merk": null,
@@ -623,40 +572,6 @@
    "categorie": "Aardappelen, groente en fruit",
    "url": "https://www.jumbo.com/aanbiedingen/avocado/3025332",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_107.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3025361",
-   "titel": "Physalis",
-   "merk": null,
-   "omschrijving": "Bak 100 gram",
-   "actie": "voor 2,49",
-   "actieprijs": 2.49,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "winkel",
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-27",
-   "categorie": "Aardappelen, groente en fruit",
-   "url": "https://www.jumbo.com/aanbiedingen/physalis/3025361",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_108.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3025362",
-   "titel": "Vijgen",
-   "merk": null,
-   "omschrijving": "Bak 4 stuks",
-   "actie": "voor 1,99",
-   "actieprijs": 1.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "winkel",
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-27",
-   "categorie": "Aardappelen, groente en fruit",
-   "url": "https://www.jumbo.com/aanbiedingen/vijgen/3025362",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_109.png"
   },
   {
    "winkel": "jumbo",
@@ -2747,7 +2662,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/aardappelgratinrollen-1210945.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1210945_Main_CMS_4_nl_nl_aardappelgratinrollen_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1210945_Main_CMS_4_nl_nl_aardappelgratinrollen_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -2764,7 +2679,7 @@
    "geldig_tot": "2026-12-22",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/stoofperen-1212610.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1212610_Main_CMS_5_nl_nl_stoofperen_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1212610_Main_CMS_5_nl_nl_stoofperen_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -2798,7 +2713,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/lychees-1215572.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1215572_Main_CMS_2_nl_nl_lychees_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1215572_Main_CMS_2_nl_nl_lychees_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3954,7 +3869,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/feestbrood-1245045.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/kerstspecial2026/Nieuw/Product_1245045_Main_CMS_1_nl_nl_feestbrood_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245045_Main_CMS_1_nl_nl_feestbrood_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5739,7 +5654,7 @@
    "geldig_tot": "2026-12-31",
    "categorie": "Een luxe kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/luxe-sap-91244677.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91244677_Main_CMS_1_nl_nl_luxe_sap_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91244677_Main_CMS_1_nl_nl_luxe_sap_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -9127,7 +9042,7 @@
   {
    "winkel": "lidl",
    "id": "11004220",
-   "titel": "Belbake Rozijnen",
+   "titel": "BELBAKE Rozijnen",
    "merk": null,
    "omschrijving": "500 g",
    "actie": "nieuwe lage prijs",
@@ -9135,7 +9050,7 @@
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-12-02",
+   "geldig_van": "2026-12-15",
    "geldig_tot": null,
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/belbake-rozijnen/p11004220",
@@ -9178,7 +9093,7 @@
   {
    "winkel": "lidl",
    "id": "11007480",
-   "titel": "Floralys Tissuedoos aloë-vera",
+   "titel": "CIEN Tissuedoos aloë-vera",
    "merk": null,
    "omschrijving": null,
    "actie": "3 x 120 stuks",
@@ -9189,7 +9104,7 @@
    "geldig_van": "2026-12-10",
    "geldig_tot": "2026-12-20",
    "categorie": "Food",
-   "url": "https://www.lidl.nl/p/floralys-tissuedoos-aloe-vera/p11007480",
+   "url": "https://www.lidl.nl/p/cien-tissuedoos-aloe-vera/p11007480",
    "afbeelding": "https://www.lidl.nl/assets/gcp543405e76e6b48e385b1f36e224ac501.png"
   },
   {
@@ -9246,7 +9161,7 @@
   {
    "winkel": "lidl",
    "id": "11150509",
-   "titel": "Nautica Gerookte zalm",
+   "titel": "NAUTICA Gerookte zalm",
    "merk": null,
    "omschrijving": null,
    "actie": "220 g",
@@ -9297,7 +9212,7 @@
   {
    "winkel": "lidl",
    "id": "11214121",
-   "titel": "chef select & you Roomboterbladerdeeg",
+   "titel": "BELBAKE Roomboterbladerdeeg",
    "merk": null,
    "omschrijving": "450 g",
    "actie": "nieuwe lage prijs",
@@ -9308,13 +9223,13 @@
    "geldig_van": "2026-12-02",
    "geldig_tot": null,
    "categorie": "Food",
-   "url": "https://www.lidl.nl/p/chef-select-you-roomboterbladerdeeg/p11214121",
+   "url": "https://www.lidl.nl/p/belbake-roomboterbladerdeeg/p11214121",
    "afbeelding": "https://www.lidl.nl/assets/gcp4c203170daaa4571a756a4c206172010.png"
   },
   {
    "winkel": "lidl",
    "id": "11214278",
-   "titel": "Primadonna Olijfolie classico",
+   "titel": "PRIMADONNA Olijfolie classico",
    "merk": null,
    "omschrijving": "1 l",
    "actie": "nieuwe lage prijs",
@@ -9518,7 +9433,7 @@
   {
    "winkel": "lidl",
    "id": "11323338",
-   "titel": "Milbona Plakken Goudse jong belegen kaas",
+   "titel": "MILBONA Plakken Goudse jong belegen kaas",
    "merk": null,
    "omschrijving": null,
    "actie": "Halve kilo",
@@ -9586,7 +9501,7 @@
   {
    "winkel": "lidl",
    "id": "11360114",
-   "titel": "Milbona Goudse stuk jong",
+   "titel": "MILBONA Goudse stuk jong",
    "merk": null,
    "omschrijving": "450 g",
    "actie": "nieuwe lage prijs",
@@ -9675,12 +9590,12 @@
    "merk": null,
    "omschrijving": "1 Stk.",
    "actie": null,
-   "actieprijs": 1.25,
+   "actieprijs": 2.49,
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-12-09",
-   "geldig_tot": "2026-12-14",
+   "geldig_van": "2026-12-15",
+   "geldig_tot": "2026-12-25",
    "categorie": "P+F",
    "url": "https://www.lidl.nl/p/kerstster/p11041153",
    "afbeelding": "https://www.lidl.nl/assets/gcpf7806b638c074dd78a1ca19509ee0fe1.png"
@@ -9722,7 +9637,7 @@
   {
    "winkel": "lidl",
    "id": "11562268",
-   "titel": "Zwagerman Kipfilet naturel",
+   "titel": "ZWAGERMAN Kipfilet naturel",
    "merk": null,
    "omschrijving": "150 g",
    "actie": "nieuwe lage prijs",
@@ -9909,7 +9824,7 @@
   {
    "winkel": "lidl",
    "id": "11317739",
-   "titel": "Fijngesneden andijvie",
+   "titel": "CHEF SELECT Fijngesneden andijvie",
    "merk": null,
    "omschrijving": "250 g",
    "actie": "nieuwe lage prijs",
@@ -9920,7 +9835,7 @@
    "geldig_van": "2026-11-13",
    "geldig_tot": null,
    "categorie": "Food",
-   "url": "https://www.lidl.nl/p/fijngesneden-andijvie/p11317739",
+   "url": "https://www.lidl.nl/p/chef-select-fijngesneden-andijvie/p11317739",
    "afbeelding": "https://www.lidl.nl/assets/gcp888bea351923436ba1e4d62bf44a2701.png"
   },
   {
@@ -9986,7 +9901,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-10",
-   "geldig_tot": "2026-12-20",
+   "geldig_tot": "2026-12-16",
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/appelsientje-fruitdrink-sinaasappel/p11559879",
    "afbeelding": "https://www.lidl.nl/assets/gcp2dfd3c75bb084e2eb52094acb88b920e.png"
@@ -9994,7 +9909,7 @@
   {
    "winkel": "lidl",
    "id": "11560144",
-   "titel": "Kordaat Kordaat",
+   "titel": "KORDAAT Kordaat",
    "merk": null,
    "omschrijving": "12 x 0,33 l",
    "actie": "12-pack",
