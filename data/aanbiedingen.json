@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2026-12-18T11:16:25.616Z",
- "datum": "2026-12-18",
+ "opgehaald_op": "2026-12-19T10:44:38.705Z",
+ "datum": "2026-12-19",
  "winkels": {
   "jumbo": {
    "ok": true,
    "aantal": 210,
-   "ms": 854
+   "ms": 905
   },
   "aldi": {
    "ok": true,
    "aantal": 203,
-   "ms": 69
+   "ms": 753
   },
   "poiesz": {
    "ok": true,
    "aantal": 189,
-   "ms": 1365
+   "ms": 1042
   },
   "lidl": {
    "ok": true,
    "aantal": 60,
-   "ms": 753
+   "ms": 555
   },
   "ah": {
    "ok": true,
    "aantal": 382,
-   "ms": 1819
+   "ms": 2
   }
  },
  "aanbiedingen": [
@@ -3648,7 +3648,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Weekacties",
    "url": "https://www.aldi.nl/product/reuze-rozijnenbollen-1202802.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202802_Main_CMS_3_nl_nl_reuze_rozijnenbollen_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1202802_Main_CMS_3_nl_nl_reuze_rozijnenbollen_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -3893,7 +3893,7 @@
    "id": "1210945",
    "titel": "Aardappelgratinrollen",
    "merk": "GOURMET",
-   "omschrijving": "700 g.",
+   "omschrijving": "700 g",
    "actie": "-20%",
    "actieprijs": 2.79,
    "aantal": 1,
@@ -3903,7 +3903,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Een luxe Kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/aardappelgratinrollen-1210945.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1210945_Main_CMS_4_nl_nl_aardappelgratinrollen_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1210945_Main_CMS_4_nl_nl_aardappelgratinrollen_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -4319,7 +4319,7 @@
    "titel": "Rijkgevulde roomboter amandelstaaf",
    "merk": null,
    "omschrijving": "250 g",
-   "actie": "OP=OP",
+   "actie": null,
    "actieprijs": 2.49,
    "aantal": 1,
    "normaalprijs": null,
@@ -4328,7 +4328,7 @@
    "geldig_tot": "2026-12-20",
    "categorie": "Een luxe Kerst maar dan goedkoop",
    "url": "https://www.aldi.nl/product/rijkgevulde-roomboter-amandelstaaf-1229368.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1229368_Main_CMS_5_nl_nl_rijkgevulde_roomboter_amandelstaaf_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1229368_Main_CMS_5_nl_nl_rijkgevulde_roomboter_amandelstaaf_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5202,7 +5202,7 @@
    "id": "1246023",
    "titel": "IJsblokjesvorm",
    "merk": null,
-   "omschrijving": "Per stuk/per set.",
+   "omschrijving": "Per stuk/per set",
    "actie": "OP=OP",
    "actieprijs": 2.99,
    "aantal": 1,
@@ -5212,7 +5212,7 @@
    "geldig_tot": "2026-12-22",
    "categorie": "Feest",
    "url": "https://www.aldi.nl/product/ijsblokjesvorm-1246023.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246023_Main_CMS_54_nl_nl_ijsblokjesvorm_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1246023_Main_CMS_54_nl_nl_ijsblokjesvorm_CW01_2024.png"
   },
   {
    "winkel": "aldi",
@@ -5518,7 +5518,7 @@
    "geldig_tot": "2026-12-22",
    "categorie": "Feest",
    "url": "https://www.aldi.nl/product/feestlampen-3-pack-1246235.html",
-   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246235_Main_CMS_2_nl_nl_feestlampen_3_pack_CW01_2024.png"
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1246235_Main_CMS_2_nl_nl_feestlampen_3_pack_CW01_2024.png"
   },
   {
    "winkel": "aldi",
