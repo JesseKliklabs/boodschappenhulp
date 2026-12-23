@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2026-12-22T12:39:54.704Z",
- "datum": "2026-12-22",
+ "opgehaald_op": "2026-12-23T12:16:41.130Z",
+ "datum": "2026-12-23",
  "winkels": {
   "jumbo": {
    "ok": true,
-   "aantal": 145,
-   "ms": 1269
+   "aantal": 144,
+   "ms": 1755
   },
   "aldi": {
    "ok": true,
-   "aantal": 166,
-   "ms": 89
+   "aantal": 167,
+   "ms": 913
   },
   "poiesz": {
    "ok": true,
    "aantal": 207,
-   "ms": 1354
+   "ms": 1596
   },
   "lidl": {
    "ok": true,
-   "aantal": 30,
-   "ms": 1181
+   "aantal": 27,
+   "ms": 2676
   },
   "ah": {
    "ok": true,
    "aantal": 231,
-   "ms": 299
+   "ms": 229
   }
  },
  "aanbiedingen": [
@@ -58,7 +58,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-11-25",
-   "geldig_tot": "2027-01-12",
+   "geldig_tot": "2027-01-13",
    "categorie": null,
    "url": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
@@ -653,7 +653,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-14",
-   "geldig_tot": "2027-01-03",
+   "geldig_tot": "2026-12-27",
    "categorie": "Verse maaltijden en gemak",
    "url": "https://www.jumbo.com/aanbiedingen/jumbos-verse-of-goed-gevulde-soepen/3023378",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_70.png"
@@ -1316,7 +1316,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-02",
-   "geldig_tot": "2026-12-29",
+   "geldig_tot": "2026-12-26",
    "categorie": "Koek, snoep, chocolade en chips",
    "url": "https://www.jumbo.com/aanbiedingen/alle-adventkalenders/3025333",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Advent%20(1).png"
@@ -1898,23 +1898,6 @@
    "categorie": "Bier en wijn",
    "url": "https://www.jumbo.com/aanbiedingen/amstel/3015143",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Amstel.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3025473",
-   "titel": "Ontvang een gratis glas bij een Stella artikel",
-   "merk": null,
-   "omschrijving": "Maximaal 2 glazen per bestelling",
-   "actie": "Gratis glas bij 1 stuk",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "online",
-   "geldig_van": "2026-12-09",
-   "geldig_tot": "2026-12-22",
-   "categorie": "Bier en wijn",
-   "url": "https://www.jumbo.com/aanbiedingen/ontvang-een-gratis-glas-bij-een-stella-artikel/3025473",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Premiaten/Leffe%20Premiaat%20Briefing.png"
   },
   {
    "winkel": "jumbo",
@@ -2812,7 +2795,7 @@
    "normaalprijs": 1.99,
    "alleen": null,
    "geldig_van": "2026-12-14",
-   "geldig_tot": "2026-12-22",
+   "geldig_tot": "2026-12-27",
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/stoofperen-1212610.html",
    "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1212610_Main_CMS_5_nl_nl_stoofperen_CW01_2024.png"
@@ -5315,6 +5298,23 @@
    "categorie": "Aardappelen, groenten en fruit",
    "url": "https://www.aldi.nl/product/krielaardappelen-91246905.html",
    "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246905_Main_CMS_1_nl_nl_krielaardappelen_CW01_2024.png"
+  },
+  {
+   "winkel": "aldi",
+   "id": "91247008",
+   "titel": "Groente, bonen of appelcompote",
+   "merk": "HAK",
+   "omschrijving": "350-370 g",
+   "actie": null,
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-21",
+   "geldig_tot": "2026-12-27",
+   "categorie": "A-merken voor ALDI-prijzen",
+   "url": "https://www.aldi.nl/product/groente-bonen-of-appelcompote-91247008.html",
+   "afbeelding": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91247008_Main_CMS_1_nl_nl_groente_bonen_of_appelcompote_CW01_2024.png"
   },
   {
    "winkel": "poiesz",
@@ -8859,11 +8859,11 @@
    "merk": null,
    "omschrijving": "2000 g",
    "actie": "nieuwe lage prijs",
-   "actieprijs": 2.59,
+   "actieprijs": 2.69,
    "aantal": 1,
    "normaalprijs": null,
    "alleen": null,
-   "geldig_van": "2026-12-22",
+   "geldig_van": "2026-12-23",
    "geldig_tot": null,
    "categorie": "F+V",
    "url": "https://www.lidl.nl/p/perssinaasappels/p11030093",
@@ -9051,7 +9051,7 @@
    "normaalprijs": null,
    "alleen": null,
    "geldig_van": "2026-12-17",
-   "geldig_tot": "2026-12-27",
+   "geldig_tot": "2026-12-23",
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/vita-d-or-frituurvet/p11039956",
    "afbeelding": "https://www.lidl.nl/assets/gcp18106f0e8173409cb198b3bd88590859.png"
@@ -9106,23 +9106,6 @@
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/leffe-blond/p11303886",
    "afbeelding": "https://www.lidl.nl/assets/gcpf8e0cb819bfa41a18d0e42cd3c7d8d6c.png"
-  },
-  {
-   "winkel": "lidl",
-   "id": "11317759",
-   "titel": "KORDAAT Krat Kordaat",
-   "merk": null,
-   "omschrijving": "24 x 300 ml",
-   "actie": "nieuwe lage prijs",
-   "actieprijs": 12.39,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-10-28",
-   "geldig_tot": null,
-   "categorie": "Food",
-   "url": "https://www.lidl.nl/p/kordaat-krat-kordaat/p11317759",
-   "afbeelding": "https://www.lidl.nl/assets/gcpc05c43cf7cce4dc6bce6442363c3a179.png"
   },
   {
    "winkel": "lidl",
@@ -9310,40 +9293,6 @@
    "categorie": "Food",
    "url": "https://www.lidl.nl/p/mora-snacks/p11673255",
    "afbeelding": "https://www.lidl.nl/assets/gcpd9449a962e47442cafbda74a8ae69661.png"
-  },
-  {
-   "winkel": "lidl",
-   "id": "11009326",
-   "titel": "Champagne Comte de Brismand Brut Reserve",
-   "merk": null,
-   "omschrijving": null,
-   "actie": "nieuwe lage prijs",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": null,
-   "geldig_tot": null,
-   "categorie": "Food",
-   "url": "https://www.lidl.nl/p/champagne-comte-de-brismand-brut-reserve/p11009326",
-   "afbeelding": "https://www.lidl.nl/assets/gcpe981c8645e1f4a70ad3deb301fe63b08.png"
-  },
-  {
-   "winkel": "lidl",
-   "id": "11558499",
-   "titel": "DELUXE Ovenverse oliebollen",
-   "merk": null,
-   "omschrijving": "10 Stk.",
-   "actie": null,
-   "actieprijs": 1.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-11-23",
-   "geldig_tot": "2026-12-23",
-   "categorie": "Food",
-   "url": "https://www.lidl.nl/p/deluxe-ovenverse-oliebollen/p11558499",
-   "afbeelding": "https://www.lidl.nl/assets/gcp10093d14e78c4524add09859d272c60a.png"
   },
   {
    "winkel": "ah",
