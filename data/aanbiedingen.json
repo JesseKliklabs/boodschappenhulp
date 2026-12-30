@@ -1,26 +1,26 @@
 {
- "opgehaald_op": "2026-12-29T13:29:32.631Z",
- "datum": "2026-12-29",
+ "opgehaald_op": "2026-12-30T12:48:29.060Z",
+ "datum": "2026-12-30",
  "winkels": {
   "jumbo": {
    "ok": true,
-   "aantal": 116,
-   "ms": 1380
+   "aantal": 114,
+   "ms": 795
   },
   "aldi": {
    "ok": true,
    "aantal": 207,
-   "ms": 105
+   "ms": 292
   },
   "poiesz": {
    "ok": true,
    "aantal": 162,
-   "ms": 1174
+   "ms": 1573
   },
   "lidl": {
    "ok": true,
    "aantal": 51,
-   "ms": 627
+   "ms": 2296
   },
   "ah": {
    "ok": false,
@@ -1041,7 +1041,7 @@
    "actieprijs": null,
    "aantal": 1,
    "normaalprijs": null,
-   "alleen": null,
+   "alleen": "online",
    "geldig_van": "2026-12-28",
    "geldig_tot": "2027-01-04",
    "categorie": "Ontbijt, broodbeleg en bakproducten",
@@ -1183,23 +1183,6 @@
    "categorie": "Frisdrank en sappen",
    "url": "https://www.jumbo.com/aanbiedingen/taksi/3023980",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_61.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3017147",
-   "titel": "Lipton",
-   "merk": null,
-   "omschrijving": "Tray 24x250ml",
-   "actie": "15% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "online",
-   "geldig_van": "2026-05-20",
-   "geldig_tot": "2026-12-29",
-   "categorie": "Frisdrank en sappen",
-   "url": "https://www.jumbo.com/aanbiedingen/lipton/3017147",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/LiptonTray.png"
   },
   {
    "winkel": "jumbo",
@@ -1577,23 +1560,6 @@
   },
   {
    "winkel": "jumbo",
-   "id": "3019131",
-   "titel": "Tray Grolsch pils blik",
-   "merk": null,
-   "omschrijving": "24 x 33 cl",
-   "actie": "voor 17,99",
-   "actieprijs": 17.99,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "online",
-   "geldig_van": "2026-06-10",
-   "geldig_tot": "2026-12-29",
-   "categorie": "Bier en wijn",
-   "url": "https://www.jumbo.com/aanbiedingen/tray-grolsch-pils-blik/3019131",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Grolsch%20omdoos%20v2.png"
-  },
-  {
-   "winkel": "jumbo",
    "id": "bierkratten_aanbieding",
    "titel": "Welke biermerken zijn bij jouw Jumbo in de aanbieding?",
    "merk": null,
@@ -1815,23 +1781,6 @@
   },
   {
    "winkel": "jumbo",
-   "id": "3018455",
-   "titel": "Neutral",
-   "merk": null,
-   "omschrijving": "Diverse grootverpakkingen",
-   "actie": "30% korting",
-   "actieprijs": null,
-   "aantal": 1,
-   "normaalprijs": null,
-   "alleen": "online",
-   "geldig_van": "2026-06-17",
-   "geldig_tot": "2026-12-29",
-   "categorie": "Huishouden en dieren",
-   "url": "https://www.jumbo.com/aanbiedingen/neutral/3018455",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Omdozen/Neutral.png"
-  },
-  {
-   "winkel": "jumbo",
    "id": "wa45_spellen",
    "titel": "Samen spellen spelen",
    "merk": null,
@@ -1863,6 +1812,23 @@
    "categorie": "Non-food en HEMA",
    "url": "https://www.jumbo.com/aanbiedingen/kerstblik-met-koekjes/3026152",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Koekblik.png"
+  },
+  {
+   "winkel": "jumbo",
+   "id": "3026459",
+   "titel": "Gouden glittershopper",
+   "merk": null,
+   "omschrijving": null,
+   "actie": "50% korting",
+   "actieprijs": null,
+   "aantal": 1,
+   "normaalprijs": null,
+   "alleen": null,
+   "geldig_van": "2026-12-30",
+   "geldig_tot": "2027-01-14",
+   "categorie": "Non-food en HEMA",
+   "url": "https://www.jumbo.com/aanbiedingen/gouden-glittershopper/3026459",
+   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Glittertas.png"
   },
   {
    "winkel": "jumbo",
@@ -5049,7 +5015,7 @@
    "titel": "Jersey hoeslaken",
    "merk": "NOVITESSE",
    "omschrijving": "Per stuk",
-   "actie": "OP=OP",
+   "actie": "VANAF",
    "actieprijs": 5.99,
    "aantal": 1,
    "normaalprijs": null,
@@ -5202,7 +5168,7 @@
    "titel": "Flanellen dekbedovertrek",
    "merk": "NOVITESSE",
    "omschrijving": "Per set",
-   "actie": "OP=OP",
+   "actie": "VANAF",
    "actieprijs": 12.99,
    "aantal": 1,
    "normaalprijs": null,
