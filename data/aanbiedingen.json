@@ -1,31 +1,31 @@
 {
- "opgehaald_op": "2027-01-01T13:38:30.290Z",
- "datum": "2027-01-01",
+ "opgehaald_op": "2027-01-02T12:11:24.818Z",
+ "datum": "2027-01-02",
  "winkels": {
   "jumbo": {
    "ok": true,
-   "aantal": 182,
-   "ms": 1095
+   "aantal": 181,
+   "ms": 967
   },
   "aldi": {
    "ok": true,
    "aantal": 207,
-   "ms": 44
+   "ms": 759
   },
   "poiesz": {
    "ok": true,
    "aantal": 162,
-   "ms": 1048
+   "ms": 1051
   },
   "lidl": {
    "ok": true,
    "aantal": 51,
-   "ms": 199
+   "ms": 113
   },
   "ah": {
    "ok": true,
    "aantal": 234,
-   "ms": 3136
+   "ms": 1
   }
  },
  "aanbiedingen": [
@@ -691,23 +691,6 @@
    "categorie": "Vlees, vis en vega",
    "url": "https://www.jumbo.com/aanbiedingen/hamburgers/3013651",
    "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Hamburgers.png"
-  },
-  {
-   "winkel": "jumbo",
-   "id": "3023447",
-   "titel": "Mini stolletjes",
-   "merk": null,
-   "omschrijving": "Amandelspijs, chocolade of appel kaneel",
-   "actie": "3 voor 1,99",
-   "actieprijs": 1.99,
-   "aantal": 3,
-   "normaalprijs": null,
-   "alleen": null,
-   "geldig_van": "2026-12-14",
-   "geldig_tot": "2027-01-01",
-   "categorie": "Brood en gebak",
-   "url": "https://www.jumbo.com/aanbiedingen/mini-stolletjes/3023447",
-   "afbeelding": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/KMstolletje.png"
   },
   {
    "winkel": "jumbo",
@@ -9700,7 +9683,7 @@
    "geldig_tot": null,
    "categorie": "F+V",
    "url": "https://www.lidl.nl/p/grapefruit/p11214557",
-   "afbeelding": "https://www.lidl.nl/assets/gcpaf491ceb61f448a0bcb720c79270d9bc.png"
+   "afbeelding": "https://www.lidl.nl/assets/gcpfdd973978d0a426b989c87b81e935c9c.png"
   },
   {
    "winkel": "lidl",
